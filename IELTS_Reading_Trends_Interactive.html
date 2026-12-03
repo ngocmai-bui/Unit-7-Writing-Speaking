@@ -1,0 +1,1980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading &amp; Trends · Complete IELTS 4–5 · Interactive Lesson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f3ee;--paper:#fff;--ink:#1d2140;--muted:#666a82;--line:#e7e2d7;
+  --brand:#4338ca;--brand-soft:#eef0ff;--ok:#15803d;--ok-soft:#e6f7ec;--bad:#c62828;--bad-soft:#fdecec;
+  --r:18px;--shadow:0 1px 2px #1d21400d,0 8px 24px -12px #1d214026;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+.ipa{font-family:'Charis SIL','Doulos SIL','Noto Sans','Segoe UI','Lucida Sans Unicode','Arial Unicode MS',sans-serif;color:var(--brand);font-size:15px}
+h1,h2,h3,h4{line-height:1.25}
+button{font-family:inherit}
+
+/* ===== Header ===== */
+header.top{color:#fff;padding:22px 20px 20px;background:
+  radial-gradient(800px 300px at 8% -20%,#7c6cff66,transparent 70%),
+  radial-gradient(600px 260px at 95% 120%,#ff6b8a40,transparent 70%),
+  linear-gradient(135deg,#1b1f3d,#28306a 55%,#3a2766)}
+.top-inner{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.brand .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700}
+.brand h1{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,3.2vw,34px);margin:2px 0 0;letter-spacing:-.01em}
+.brand p{margin:2px 0 0;opacity:.8;font-size:14px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{background:#ffffff17;border:1px solid #ffffff2e;color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none}
+.pill select{background:transparent;color:#fff;border:0;font:inherit;cursor:pointer}
+.pill select option{color:#1d2140}
+.pill input[type=range]{width:80px;accent-color:#ffc53d}
+.pill input[type=checkbox]{accent-color:#ffc53d}
+.score{background:#ffc53d;color:#1d2140;font-weight:800;border-color:#ffc53d}
+
+/* ===== Tabs ===== */
+nav.tabs{position:sticky;top:0;z-index:30;background:#fffdf8ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs-inner{max-width:1180px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:9px 14px;scrollbar-width:none}
+.tab{border:0;background:transparent;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;color:var(--muted);cursor:pointer;white-space:nowrap;transition:.2s}
+.tab:hover{background:#0000000a;color:var(--ink)}
+.tab.active{background:var(--ink);color:#fff}
+
+main{max-width:1180px;margin:auto;padding:26px 16px 90px}
+.page{display:none;--acc:#4338ca;--acc-soft:#eef0ff}
+.page.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#p-vocab{--acc:#7c3aed;--acc-soft:#f3edff}
+#p-speak{--acc:#c2337a;--acc-soft:#fdeef5}
+#p-pron{--acc:#8b5cf6;--acc-soft:#f2eeff}
+#p-wtheory,#p-write{--acc:#0f8b7f;--acc-soft:#e3f5f2}
+#p-grammar{--acc:#c2410c;--acc-soft:#fff0e6}
+#p-spell{--acc:#1d6fd6;--acc-soft:#e8f1ff}
+#p-game{--acc:#d97706;--acc-soft:#fff5df}
+
+.sec-head{margin:6px 0 20px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.sec-head h2{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.6vw,40px);margin:2px 0 6px;letter-spacing:-.015em}
+.sec-head p{margin:0;color:var(--muted);max-width:760px}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:0 0 18px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:19px}
+.card h4{margin:14px 0 6px;font-size:16px}
+.theory{border-left:6px solid var(--acc);background:linear-gradient(100deg,var(--acc-soft),#fff 55%)}
+.theory .tag{display:inline-block;background:var(--acc);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.hl{background:linear-gradient(transparent 55%,#ffe08a 55%);font-weight:600}
+.acc{color:var(--acc);font-weight:700}
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+table.t th,table.t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{background:var(--acc-soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--acc)}
+.tablewrap{overflow-x:auto}
+
+/* ===== Exercises ===== */
+.ex-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.num{min-width:36px;height:36px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800;flex:none;padding:0 8px}
+.ins{font-weight:700;font-size:16.5px}
+.ins small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+input.gap,select.gap{font:inherit;font-weight:600;border:0;border-bottom:2px dashed var(--acc);background:var(--acc-soft);padding:1px 8px;border-radius:7px 7px 0 0;min-width:96px;color:var(--ink);outline:none;transition:.15s;max-width:100%}
+input.gap:focus,select.gap:focus{background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.gap.ok{border-bottom:2px solid var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
+.gap.bad{border-bottom:2px solid var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+.eg{font-weight:700;color:var(--acc);font-style:italic;border-bottom:2px solid var(--acc);padding:0 4px}
+ol.q{padding-left:22px;margin:6px 0}
+ol.q>li{margin:9px 0}
+.ex-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;padding-top:14px;border-top:1px dashed var(--line)}
+.btn{font-weight:600;font-size:14px;border-radius:11px;padding:8px 15px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btn.primary:hover{filter:brightness(1.08);color:#fff}
+.btn.big{font-size:16px;padding:12px 20px}
+.result{font-weight:800;margin-left:4px}
+.result.full{color:var(--ok)}
+button.say{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--acc);display:inline-grid;place-items:center;cursor:pointer;vertical-align:middle;flex:none;padding:0;transition:.15s;font-size:14px;line-height:1}
+button.say:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.say.sm{width:24px;height:24px}
+button.say.sm svg{width:13px;height:13px}
+button.say.playing{background:var(--acc);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--acc-soft)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.tts{cursor:pointer;border-radius:6px;transition:background .15s}
+.tts:hover{background:var(--acc-soft)}
+.mcq{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:7px 14px;cursor:pointer;font-weight:600;font-size:15px;transition:.15s;color:var(--ink)}
+.opt:hover{border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:var(--acc-soft);color:var(--acc)}
+.opt.ok{border-color:var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
+.opt.bad{border-color:var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+details.reveal{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fcfbf8}
+details.reveal summary{cursor:pointer;padding:10px 14px;font-weight:700;color:var(--acc);list-style:none}
+details.reveal summary::before{content:"▸ ";}
+details.reveal[open] summary::before{content:"▾ ";}
+details.reveal>div{padding:0 16px 14px}
+.box-word{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border:2px dashed var(--acc);border-radius:12px;background:var(--acc-soft);margin:6px 0 12px}
+.box-word span{font-weight:700;color:var(--acc);padding:2px 10px;background:#fff;border-radius:8px;cursor:pointer}
+.chart-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;margin:10px 0;max-width:720px}
+svg.chart{width:100%;height:auto;display:block}
+.c-title{font-weight:700;font-size:15px;fill:#1d2140}
+.c-ax{font-size:12px;fill:#666a82}
+.c-lab{font-size:12px;fill:#444}
+.c-grid{stroke:#ece8df}
+.c-val{font-size:11px;font-weight:700;fill:#1d2140}
+
+.tnote{display:none;border:1.5px dashed #d4a017;background:#fffaeb;border-radius:12px;padding:10px 14px;margin:12px 0;font-size:14.5px}
+.tnote::before{content:"👩‍🏫 Teacher's note";display:block;font-weight:800;color:#a16207;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+body.teacher .tnote{display:block}
+.advice{background:#1d2140;color:#fff;border-radius:16px;padding:16px 20px}
+.advice b{color:#ffc53d}
+
+/* speech bubbles */
+.bubble{position:relative;background:#fff;border:2px solid var(--acc);border-radius:18px;padding:14px 16px 12px 58px;margin:12px 0}
+.bubble .who{position:absolute;left:12px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:grid;place-items:center}
+.statements{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.stmt{border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;background:#fff}
+.stmt p{margin:0 0 8px;font-weight:600}
+.stmt .yn{display:flex;gap:6px}
+.stmt .yn button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:5px;cursor:pointer;font-weight:600;font-size:13px}
+.stmt .yn button.on.y{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.stmt .yn button.on.n{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.cue{background:#fff;border:2px solid var(--acc);border-radius:16px;padding:16px 20px;box-shadow:6px 6px 0 var(--acc-soft)}
+.cue h4{margin:0 0 6px}
+.cue ul{margin:4px 0 6px;padding-left:22px}
+textarea{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical;min-height:70px;background:#fffdfa}
+textarea:focus,input.txt:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+input.txt{font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;width:100%;background:#fffdfa}
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.notes-grid label{font-weight:700;font-size:14px;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;cursor:pointer;transition:.15s;color:var(--ink)}
+.chip:hover{border-color:var(--acc)}
+.chip.picked{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.chip.bad{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.sorter .pool{min-height:52px;border:2px dashed var(--line);border-radius:14px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.sorter .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sorter .col{border:2px solid var(--acc);border-radius:14px;min-height:130px;padding:10px;cursor:pointer;background:#fff;transition:.15s}
+.sorter .col:hover{background:var(--acc-soft)}
+.sorter .col h4{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+.sorter .col .chip{margin:3px}
+
+/* timer */
+.timer{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#1d2140;color:#fff;border-radius:16px;padding:12px 16px}
+.timer .clock{font-family:Fraunces,serif;font-size:38px;font-weight:800;min-width:110px;letter-spacing:.02em}
+.timer .lbl{font-size:13px;opacity:.75;min-width:120px}
+.timer .btn{background:#ffffff14;color:#fff;border-color:#ffffff33}
+.timer .btn:hover{background:#ffc53d;color:#1d2140}
+.timer.done .clock{color:#ff8a8a;animation:blink 1s 3}
+@keyframes blink{50%{opacity:.2}}
+
+/* syllables */
+.sw-row{display:flex;flex-wrap:wrap;gap:10px 18px}
+.sw{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:6px 8px}
+.syl{border:0;background:var(--acc-soft);color:var(--ink);font-weight:600;font-size:17px;padding:4px 9px;border-radius:8px;cursor:pointer;transition:.15s}
+.syl:hover{background:#e0d7ff}
+.syl.sel{background:var(--acc);color:#fff;transform:scale(1.12) translateY(-2px)}
+.syl.ok{background:var(--ok)!important;color:#fff!important}
+.syl.bad{background:var(--bad)!important;color:#fff!important}
+.stress-big{font-size:20px;font-weight:600}
+.stress-big b{color:var(--acc);text-transform:uppercase;font-weight:800}
+.rec{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rec .dot{width:12px;height:12px;border-radius:50%;background:#bbb}
+.rec.on .dot{background:#e11d48;animation:blink 1s infinite}
+
+/* strength scale */
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0}
+.scale div{border-radius:12px;padding:10px 8px;text-align:center;font-weight:700;color:#fff;font-size:14px}
+.scale small{display:block;font-weight:500;opacity:.9;font-size:12px}
+
+/* ===== Vocabulary ===== */
+.vtool{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.vtool .txt{max-width:320px}
+.catbar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.catbar .chip.picked{background:var(--c,var(--ink));border-color:var(--c,var(--ink))}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px 14px 22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.vcard::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--c)}
+.vtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.vw{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:800;line-height:1.15}
+.vmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:3px}
+.pos{font-size:12px;font-weight:700;background:#f1f0f6;border-radius:6px;padding:1px 7px;color:var(--muted)}
+.cat-tag{font-size:11px;font-weight:700;color:var(--c)}
+.vbtns{display:flex;gap:6px}
+.senses{margin:10px 0 0;padding-left:20px}
+.senses>li{margin-bottom:9px}
+.senses>li::marker{color:var(--c);font-weight:800}
+.en{font-size:15px}
+.vi{color:#a14b06;font-size:14.5px;font-weight:600}
+body.novi .vi{display:none}
+.exl{list-style:none;padding:0;margin:4px 0 0}
+.exl li{display:flex;gap:7px;align-items:flex-start;font-size:14.5px;font-style:italic;color:#2c3050;margin:3px 0}
+.exl li b{font-style:normal;color:var(--c)}
+.exl .say{margin-top:1px}
+.note{margin-top:8px;font-size:13.5px;background:#f7f6fb;border-radius:10px;padding:6px 10px;color:#3b3f5c}
+
+/* flashcards */
+.modal{position:fixed;inset:0;background:#0f1230cc;display:none;place-items:center;z-index:100;padding:16px}
+.modal.open{display:grid}
+.fc{width:min(560px,100%);perspective:1200px}
+.fc-card{height:340px;position:relative;transform-style:preserve-3d;transition:transform .5s;cursor:pointer}
+.fc-card.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.fc-back{transform:rotateY(180deg);background:#fffaf0}
+.fc-face .vw{font-size:40px}
+.fc-nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:#fff;gap:10px}
+.fc-nav .btn{background:#ffffff1a;color:#fff;border-color:#ffffff40}
+
+/* home */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.sorter .cols{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;cursor:pointer;transition:.2s;text-align:left}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--tc)}
+.tile .ic{font-size:26px}
+.tile b{display:block;margin-top:4px;color:var(--tc)}
+.tile span{font-size:13.5px;color:var(--muted)}
+
+/* game */
+.game{max-width:720px;margin:auto;text-align:center}
+.game .qbox{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.game .prompt{font-size:22px;font-weight:700;margin:10px 0 18px}
+.game .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.game .opt{font-size:17px;padding:12px}
+.progress{height:10px;background:#eee;border-radius:99px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:var(--acc);width:0;transition:.3s}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);background:#1d2140;color:#fff;padding:10px 18px;border-radius:12px;font-weight:600;z-index:200;transition:.3s;max-width:90vw}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.confetti{position:fixed;top:-30px;font-size:24px;z-index:300;pointer-events:none;animation:drop 1.6s ease-in forwards}
+@keyframes drop{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+.wc{font-weight:800}
+.wc.good{color:var(--ok)}
+.check-list label{display:block;margin:4px 0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+@media print{nav.tabs,header .tools,.ex-actions{display:none}.page{display:block!important}}
+
+.counter{display:flex;align-items:center;gap:8px}
+.counter button{width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:18px;cursor:pointer;color:var(--acc)}
+.counter button:hover{background:var(--acc);color:#fff}
+.counter b{min-width:28px;text-align:center;font-size:22px}
+.covered svg{filter:blur(14px);opacity:.3;transition:.3s}
+.stress-ans{display:none;color:var(--acc);font-weight:800;margin-left:8px;letter-spacing:.03em}
+.show-stress .stress-ans{display:inline}
+.stmt .yn3 button.on{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.tip{background:var(--acc-soft);border-radius:12px;padding:10px 14px;margin:10px 0}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <div class="eyebrow">Complete IELTS Bands 4–5 · Literacy skills</div>
+      <h1>Reading, Literacy &amp; Describing Trends</h1>
+      <p>Speaking Parts 2 &amp; 3 · Word stress · Writing Task 1 · Prepositions · Adverbs</p>
+    </div>
+    <div class="tools">
+      <label class="pill" title="Accent">🔊
+        <select id="accent"><option value="en-GB">UK</option><option value="en-US">US</option></select>
+      </label>
+      <label class="pill" title="Speaking speed">🐢 <input type="range" id="rate" min="0.5" max="1.2" step="0.05"> 🐇</label>
+      <label class="pill"><input type="checkbox" id="showVi"> Vietnamese meanings</label>
+      <label class="pill"><input type="checkbox" id="teacherMode"> Teacher mode</label>
+      <span class="pill score" id="scoreBox">⭐ <span id="score">0</span> points</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="tabs-inner">
+    <button class="tab active" data-p="home">🏠 Overview</button>
+    <button class="tab" data-p="vocab">📚 Vocabulary</button>
+    <button class="tab" data-p="speak">🗣️ Speaking</button>
+    <button class="tab" data-p="pron">🎵 Pronunciation</button>
+    <button class="tab" data-p="wtheory">📈 Writing: Theory</button>
+    <button class="tab" data-p="write">✍️ Writing: Practice</button>
+    <button class="tab" data-p="grammar">🧩 Prepositions</button>
+    <button class="tab" data-p="spell">🔤 Adverbs</button>
+    <button class="tab" data-p="game">🎮 Game</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<section class="page active" id="p-home">
+  <div class="sec-head">
+    <div class="kicker">Lesson overview</div>
+    <h2>What are we learning today?</h2>
+    <p>Click a section to start. Click 🔊, or any sentence that lights up when you point at it, to hear it read aloud.</p>
+  </div>
+  <div class="hero">
+    <div class="card">
+      <h3>🗺️ Lesson map</h3>
+      <div class="tiles">
+        <button class="tile" style="--tc:#7c3aed" data-go="vocab"><div class="ic">📚</div><b>Vocabulary</b><span>170 words &amp; phrases with IPA, definitions, examples and audio</span></button>
+        <button class="tile" style="--tc:#c2337a" data-go="speak"><div class="ic">🗣️</div><b>Speaking Parts 2 &amp; 3</b><span>Talk about reading; give opinions and reasons</span></button>
+        <button class="tile" style="--tc:#8b5cf6" data-go="pron"><div class="ic">🎵</div><b>Word stress</b><span>Count syllables, find the stress, exaggerate it</span></button>
+        <button class="tile" style="--tc:#0f8b7f" data-go="wtheory"><div class="ic">📈</div><b>Writing Task 1</b><span>Describe trends: rise, fall, peak, fluctuate</span></button>
+        <button class="tile" style="--tc:#c2410c" data-go="grammar"><div class="ic">🧩</div><b>Prepositions</b><span>from, to, by, at, of, in, over, during, between</span></button>
+        <button class="tile" style="--tc:#1d6fd6" data-go="spell"><div class="ic">🔤</div><b>Adjective → Adverb</b><span>slight → slightly, dramatic → dramatically</span></button>
+        <button class="tile" style="--tc:#d97706" data-go="game"><div class="ic">🎮</div><b>Vocabulary game</b><span>Listen &amp; choose, definitions, gap fill</span></button>
+      </div>
+    </div>
+    <div class="card theory">
+      <span class="tag">Objectives</span>
+      <h3>By the end of the lesson, you can…</h3>
+      <ol>
+        <li>talk about your reading habits and describe a book or article (Speaking Part 2).</li>
+        <li>give a clear opinion and support it with reasons (Speaking Part 3), using phrases like <i>In my view…, One reason is that…</i></li>
+        <li>stress words correctly, e.g. <i>edu·CA·tion, il·LI·terate</i>.</li>
+        <li>describe trends with <b>noun phrases</b> (<i>a slight increase</i>) and <b>verb phrases</b> (<i>increased slightly</i>).</li>
+        <li>use the correct prepositions and tenses (past simple / present perfect) to describe graphs.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="card">
+    <h3>⏱️ Suggested 90-minute plan</h3>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Time</th><th>Activity</th><th>Section</th></tr>
+      <tr><td>0–10'</td><td>Warmer: class survey on reading habits → live bar chart → one-sentence summary</td><td>Speaking · Ex 1</td></tr>
+      <tr><td>10–25'</td><td>Part 2: “good things to do” checklist, 1-minute notes, 2-minute talks in pairs with peer feedback, change partners</td><td>Speaking · Ex 2–3</td></tr>
+      <tr><td>25–40'</td><td>Part 1 vs Part 3, match questions &amp; answers, opinion/reason phrases, synonyms, O–R–E answers</td><td>Speaking · Ex 4–8</td></tr>
+      <tr><td>40–50'</td><td>Word stress: count syllables, predict, listen, exaggerate</td><td>Pronunciation</td></tr>
+      <tr><td>50–70'</td><td>Warmer (rising or falling?), trend language, Ex 1–4</td><td>Writing</td></tr>
+      <tr><td>70–85'</td><td>Tenses, overview, Ex 5–10</td><td>Writing</td></tr>
+      <tr><td>85–90'</td><td>Quick check on prepositions/adverbs; homework: Ex 11 + vocabulary game</td><td>Prepositions · Adverbs · Game</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- ================= VOCAB ================= -->
+<section class="page" id="p-vocab">
+  <div class="sec-head">
+    <div class="kicker">Vocabulary bank</div>
+    <h2>Vocabulary for Speaking &amp; Writing</h2>
+    <p>Learner-dictionary style definitions, example sentences for each meaning, and optional Vietnamese meanings. Click 🔊 to listen and 🐢 to listen slowly.</p>
+  </div>
+  <div class="vtool">
+    <input class="txt" id="vsearch" placeholder="🔎 Search a word or meaning…">
+    <button class="btn primary" id="fcOpen">🃏 Flashcards</button>
+    <span class="muted small" id="vcount"></span>
+  </div>
+  <div class="catbar" id="catbar"></div>
+  <div class="vgrid" id="vgrid"></div>
+</section>
+
+<!-- ================= SPEAKING ================= -->
+<section class="page" id="p-speak">
+  <div class="sec-head">
+    <div class="kicker">Speaking · Parts 2 and 3</div>
+    <h2>Talking about reading</h2>
+    <p>Topic: reading habits, reading for your studies, and why reading matters for children and adults.</p>
+  </div>
+
+  <!-- Ex 1 survey -->
+  <div class="card">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Class survey: which of these statements are true for you, and why?<small>Raise your hand if a statement is true for you. The teacher counts the students and the chart updates.</small></div></div>
+    <div class="statements" id="survey"></div>
+    <div class="chart-wrap" id="chSurvey"></div>
+    <div class="tip small">📊 <b>Which type of chart shows this information most clearly?</b> A bar chart is clearest, because we are comparing separate categories, not changes over time.</div>
+    <h4>✏️ Write a short summary of the chart.</h4>
+    <div class="chips"><span class="chip tts">The bar chart shows how many students in our class…</span><span class="chip tts">The most common answer was…</span><span class="chip tts">Only … students said that…</span><span class="chip tts">Nobody in our class…</span></div>
+    <textarea placeholder="The bar chart shows…"></textarea>
+    <h4>✏️ Write another sentence about reading which is true for you.</h4>
+    <input class="txt" placeholder="I usually read…">
+    <button class="btn" id="surveyReset" style="margin-top:10px">↺ Reset the survey</button>
+    <div class="tnote">Ask each student by name: “Which statement is true for you? Why?” Then show the chart and ask what type of chart shows the data most clearly (a bar chart). Students write a short summary; it doesn't need to be Writing Task 1 length. Ask them to compare their summaries afterwards. This builds a bridge to the Writing section.</div>
+  </div>
+
+  <div class="grid2">
+    <div class="card theory">
+      <span class="tag">Theory</span>
+      <h3>Speaking Part 2: the long turn</h3>
+      <ul>
+        <li>You get a <b>cue card</b> and have <b>one minute</b> to make some notes. Then you speak for <b>1–2 minutes</b>.</li>
+        <li>Use the points on the card as your <b>plan</b> and talk about each one in order.</li>
+        <li>It happened in the past, so use the <b>past simple</b>: <i>I read…, It was about…</i></li>
+        <li>“How long it took you to read” → <span class="hl">It took me + time + to read it.</span></li>
+        <li>Write <b>key words</b> in your notes, not full sentences.</li>
+      </ul>
+    </div>
+    <div class="card theory">
+      <span class="tag">Theory</span>
+      <h3>Speaking Part 1 vs Part 3</h3>
+      <p><b>Part 1</b>: questions about <b>you</b>, your life and your experience.<br><i class="tts">Do you enjoy reading? What did you read last week?</i></p>
+      <p><b>Part 3</b>: <b>more general, less personal</b> questions. You need to give your <b>opinions</b> on general topics and support them.<br><i class="tts">Why do some adults dislike reading?</i></p>
+      <p><b>Answer formula: O–R–E</b> = <b>O</b>pinion → <b>R</b>eason(s) → <b>E</b>xample</p>
+    </div>
+  </div>
+
+  <!-- Ex 2-3 -->
+  <div class="card">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Read the Speaking Part 2 task. Write brief notes for each part and note down vocabulary you can use.<small>In the exam, you have <b>one minute</b> to make notes. Use the timer.</small></div></div>
+    <div class="grid2">
+      <div class="cue">
+        <h4 class="tts">Describe a book or article that you enjoyed reading for your studies.</h4>
+        <div>You should say:</div>
+        <ul>
+          <li class="tts">what the book or article was about</li>
+          <li class="tts">why you read it</li>
+          <li class="tts">how long it took you to read</li>
+        </ul>
+        <div class="tts">and explain why you enjoyed reading it.</div>
+      </div>
+      <div>
+        <div class="timer" id="timer1">
+          <div><div class="lbl" id="t1lbl">Ready</div><div class="clock" id="t1clock">1:00</div></div>
+          <button class="btn" data-t="60" data-l="⏳ Making notes (1 min)">Notes 1:00</button>
+          <button class="btn" data-t="120" data-l="🎤 Speaking (2 min)">Talk 2:00</button>
+          <button class="btn" data-t="0">Stop</button>
+        </div>
+        <p class="small muted">Tip: look at your notes while you speak, but don't read them out.</p>
+      </div>
+    </div>
+    <h4>📝 My notes</h4>
+    <div class="notes-grid">
+      <div><label>What was it about?</label><textarea placeholder="topic, key ideas…"></textarea></div>
+      <div><label>Why did you read it?</label><textarea placeholder="assignment, project, teacher recommended…"></textarea></div>
+      <div><label>How long did it take?</label><textarea placeholder="It took me…"></textarea></div>
+      <div><label>Why did you enjoy it?</label><textarea placeholder="informative, easy to follow, useful…"></textarea></div>
+    </div>
+    <h4>🧰 Vocabulary you can use <span class="small muted">(click to listen)</span></h4>
+    <div class="chips">
+      <span class="chip tts">an article about…</span><span class="chip tts">a textbook</span><span class="chip tts">for my biology project</span><span class="chip tts">my teacher recommended it</span><span class="chip tts">I had to write an assignment</span><span class="chip tts">it took me about a week to read</span><span class="chip tts">I took notes on the key points</span><span class="chip tts">informative</span><span class="chip tts">easy to follow</span><span class="chip tts">thought-provoking</span><span class="chip tts">it broadened my knowledge</span><span class="chip tts">it was really useful for my studies</span>
+    </div>
+  </div>
+
+  <div class="card ex" id="sp3">
+    <div class="ex-head"><div class="num">3</div><div class="ins">Before you speak: are these good things to do in Speaking Part 2?<small>Choose Yes or No for each one.</small></div></div>
+    <ol class="q">
+      <li><span class="tts">Introduce your talk with a short phrase.</span><div class="mcq" data-a="0"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Stop talking after a minute.</span><div class="mcq" data-a="1"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Talk about several books or articles.</span><div class="mcq" data-a="1"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Look at the examiner while you're speaking.</span><div class="mcq" data-a="0"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Give reasons and examples.</span><div class="mcq" data-a="0"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Ignore your mistakes.</span><div class="mcq" data-a="1"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+      <li><span class="tts">Finish with a concluding sentence.</span><div class="mcq" data-a="0"><button class="opt">Yes</button><button class="opt">No</button></div></li>
+    </ol>
+    <details class="reveal"><summary>Why?</summary><div>
+      <ol class="small">
+        <li><b>Yes</b>: e.g. <i>I'm going to talk about… / The subject of my talk is…</i></li>
+        <li><b>No</b>: keep going for two minutes, or until the examiner says <i>thank you</i>.</li>
+        <li><b>No</b>: the task asks about <b>a</b> book or article, so stay relevant.</li>
+        <li><b>Yes</b>: eye contact makes you sound confident and natural.</li>
+        <li><b>Yes</b>: they make your talk longer and more interesting.</li>
+        <li><b>No</b>: correct yourself if possible.</li>
+        <li><b>Yes</b>: e.g. <i>So, to finish off… / Finally, I'd like to say…</i></li>
+      </ol>
+    </div></details>
+    <div class="grid2" style="margin-top:10px">
+      <div><h4>🎬 Starting your talk</h4><div class="chips"><span class="chip tts">I'm going to talk about…</span><span class="chip tts">The subject of my talk is…</span><span class="chip tts">I'd like to tell you about…</span></div></div>
+      <div><h4>🏁 Finishing your talk</h4><div class="chips"><span class="chip tts">So, to finish off, …</span><span class="chip tts">Finally, I'd like to say that…</span><span class="chip tts">All in all, it was…</span></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">3b</div><div class="ins">Work in pairs. Take turns to give your talk. Speak for two minutes.<small>The listener completes this checklist and gives feedback when the speaker has finished.</small></div></div>
+    <div class="grid2">
+      <div class="check-list">
+        <b>👂 Listener's checklist: did your partner…</b>
+        <label><input type="checkbox"> introduce the talk with a short phrase?</label>
+        <label><input type="checkbox"> talk about all the points on the card?</label>
+        <label><input type="checkbox"> keep going for two minutes?</label>
+        <label><input type="checkbox"> look at you while speaking?</label>
+        <label><input type="checkbox"> give reasons and examples?</label>
+        <label><input type="checkbox"> correct their own mistakes?</label>
+        <label><input type="checkbox"> finish with a concluding sentence?</label>
+      </div>
+      <div>
+        <label class="acc">⭐ One thing your partner did well:</label><input class="txt" placeholder="You used…">
+        <label class="acc" style="display:block;margin-top:8px">🛠 One thing to improve:</label><input class="txt" placeholder="Next time, try to…">
+        <p class="small muted">Then <b>change partners</b> and give your talk again, using the feedback you received.</p>
+      </div>
+    </div>
+    <details class="reveal"><summary>Sample answer</summary><div>
+      <p><button class="say" data-say-id="p2sample"></button> <span class="small muted">Listen to the whole talk</span></p>
+      <div id="p2sample">
+      <p><span class="hl">I'm going to talk about</span> an article I read <span class="hl">for my biology project</span> last semester. It was called “Why teenagers need more sleep”, and I found it on a science website for students.</p>
+      <p>The article <span class="hl">was about</span> how sleep affects our brain. It explained that teenagers need about eight to ten hours of sleep a night, and that while we sleep, our brain stores the information we learned during the day.</p>
+      <p><span class="hl">I read it because</span> my group had to give a presentation about healthy habits, and my teacher <span class="hl">recommended</span> it to us. It wasn't very long, so <span class="hl">it only took me about thirty minutes to read</span>, but I read it twice and <span class="hl">took notes on the key points</span>.</p>
+      <p>I really enjoyed reading it <span class="hl">for two reasons</span>. First, it was very <span class="hl">informative</span> and <span class="hl">easy to follow</span>, with clear charts and real examples. Second, it was useful for my own life. After reading it, I stopped using my phone late at night, and now I feel much more focused in class. <span class="hl">So, to finish off</span>, it was one of the most useful things I have read for my studies.</p>
+      </div>
+    </div></details>
+    <div class="tnote">On MS Teams, give everyone one minute of note time on the shared timer, then send pairs to breakout rooms. When everyone has finished, round up the feedback with the whole class and give advice on any difficulties that came up. If there's time, change partners so students can put the feedback into practice.</div>
+  </div>
+
+  <!-- Ex 4 -->
+  <div class="card ex" id="sp0">
+    <div class="ex-head"><div class="num">4a</div><div class="ins">Warmer: Part 1 or Part 3 question?</div></div>
+    <ol class="q">
+      <li><span class="tts">Do you enjoy reading?</span><div class="mcq" data-a="0"><button class="opt">Part 1</button><button class="opt">Part 3</button></div></li>
+      <li><span class="tts">Why do some adults dislike reading?</span><div class="mcq" data-a="1"><button class="opt">Part 1</button><button class="opt">Part 3</button></div></li>
+      <li><span class="tts">What did you read last week?</span><div class="mcq" data-a="0"><button class="opt">Part 1</button><button class="opt">Part 3</button></div></li>
+      <li><span class="tts">How can governments encourage people to read more?</span><div class="mcq" data-a="1"><button class="opt">Part 1</button><button class="opt">Part 3</button></div></li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="sp4">
+    <div class="ex-head"><div class="num">4</div><div class="ins">Match the Speaking Part 3 questions with the answers (A–B).</div></div>
+    <ol class="q">
+      <li><span class="tts">How important is it for children to read books?</span> → <select class="gap" data-a="B" data-opts="A,B"></select></li>
+      <li><span class="tts">When do children usually read books?</span> → <select class="gap" data-a="A" data-opts="A,B"></select></li>
+    </ol>
+    <div class="bubble"><div class="who">A</div><span class="tts">I think they enjoy doing this with their parents, um, they like to read with their parents, particularly at bedtime, because it helps them relax … small children do a lot of activities during the day, so they need to calm down at night, and reading's good for that.</span></div>
+    <div class="bubble"><div class="who">B</div><span class="tts">In my view, it's essential. Um … one reason is that books are good for children's imagination … and another is just that we all need to learn to read – it's part of our education. No one wants to be illiterate when they grow up.</span></div>
+    <details class="reveal"><summary>Extension: why are these good answers?</summary><div>
+      <ul><li>They <b>don't repeat the words of the question</b>. They use their own words.</li><li>They <b>give several reasons</b>.</li><li>They start with a <b>clear opinion</b>.</li></ul>
+    </div></details>
+  </div>
+
+  <!-- Ex 5 -->
+  <div class="card ex" id="sp5">
+    <div class="ex-head"><div class="num">5–6</div><div class="ins">Complete the table with words and phrases for introducing opinions and giving reasons.<small>Click a phrase, then click the correct column. 🎧 = phrases from the recording (Exercise 6, track 09).</small></div></div>
+    <div class="sorter">
+      <div class="pool" id="pool5"></div>
+      <div class="cols">
+        <div class="col" data-col="op"><h4>🟣 Introducing an opinion</h4></div>
+        <div class="col" data-col="re"><h4>🔵 Giving a reason</h4></div>
+      </div>
+    </div>
+    <h4>➕ Extension: can you think of other phrases to add?</h4>
+    <input class="txt" placeholder="e.g. Personally, … / This is because …">
+  </div>
+
+  <!-- Ex 7 -->
+  <div class="card ex" id="sp7">
+    <div class="ex-head"><div class="num">7a</div><div class="ins">Use your own words! Find words with a similar meaning.<small>You get extra marks for using your own vocabulary instead of repeating the words of the question.</small></div></div>
+    <ol class="q" style="line-height:2.2">
+      <li>Which word does speaker B use that means <i>“can't read or write”</i>? <input class="gap" data-a="illiterate"></li>
+      <li><b>dislike</b> = <input class="gap" size="16" data-a="hate|not enjoy|not like|not find enjoyable|don't enjoy|don't like"></li>
+      <li><b>problems</b> = <input class="gap" data-a="difficulties|issues|troubles|difficulty"></li>
+      <li><b>encouraged</b> = <input class="gap" data-a="persuaded|motivated|inspired"></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">7</div><div class="ins">Discuss how to answer these questions, giving your opinions and ideas and supporting them with reasons.</div></div>
+    <div class="tip small">💡 Think of <b>several ideas</b> for each question. Give <b>general, not personal</b> answers. Use phrases from the table in Exercise 5.</div>
+    <div id="p3qs"></div>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">8</div><div class="ins">Change partners and take turns to ask and answer the questions. Random speaker! 🎲<small>Type the students' names, separated by commas, then click to choose a speaker and a question.</small></div></div>
+    <input class="txt" id="names" placeholder="e.g. An, Binh, Chi, Dung, Ha, Minh">
+    <div style="display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap">
+      <button class="btn primary big" id="pickBtn">🎲 Pick at random</button>
+      <div id="pickOut" style="font-size:18px"></div>
+    </div>
+    <h4>🏆 Round-up</h4>
+    <div class="notes-grid">
+      <div><label>Who had a particularly good answer? What was it?</label><textarea></textarea></div>
+      <div><label>What was good about it?</label><textarea></textarea></div>
+      <div><label>What could be improved?</label><textarea></textarea></div>
+    </div>
+  </div>
+
+  <div class="advice">
+    <b>Exam advice · Speaking Part 3</b>
+    <ul style="margin:6px 0 0">
+      <li>Introduce your opinion clearly.</li>
+      <li>Use appropriate words and phrases to introduce your reasons.</li>
+      <li>Use your own words rather than repeating the question.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= PRONUNCIATION ================= -->
+<section class="page" id="p-pron">
+  <div class="sec-head">
+    <div class="kicker">Pronunciation · Word stress 2</div>
+    <h2>Word stress</h2>
+    <p>You will pronounce words more clearly if you stress the correct syllable. You can check word stress in any good learner's dictionary.</p>
+  </div>
+  <div class="grid2">
+    <div class="card theory">
+      <span class="tag">Theory</span>
+      <h3>What is word stress?</h3>
+      <p>The stressed syllable is <b>louder, longer and higher</b>. In IPA, the mark <b class="ipa">ˈ</b> comes <u>before</u> the stressed syllable: <span class="ipa">/ˌedʒuˈkeɪʃn/</span>.</p>
+      <p class="stress-big tts" data-text="education">e · du · <b>CA</b> · tion</p>
+      <p class="small">Classroom tip: clap once for each syllable, and clap <b>loudly</b> on the stressed one.</p>
+    </div>
+    <div class="card theory">
+      <span class="tag">Common patterns</span>
+      <div class="tablewrap"><table class="t">
+        <tr><th>Pattern</th><th>Examples</th></tr>
+        <tr><td>2-syllable nouns / adjectives → usually the 1st syllable</td><td class="tts">ˈparents, ˈchatting, ˈstable</td></tr>
+        <tr><td>2-syllable verbs → usually the 2nd syllable</td><td class="tts">reˈlax, preˈfer, enˈjoy, deˈcline</td></tr>
+        <tr><td>-tion, -sion → the syllable just before</td><td class="tts">eduˈcation, imagiˈnation, fluctuˈation</td></tr>
+        <tr><td>-ity, -ic, -ical → the syllable just before</td><td class="tts">acˈtivities, draˈmatic, ˈlogical</td></tr>
+        <tr><td>Prefixes il-, dis-, un- are usually not stressed</td><td class="tts">iˈlliterate, disˈcussing, unemˈployment</td></tr>
+        <tr><td>Noun–verb pairs: noun → 1st, verb → 2nd</td><td class="tts">an ˈincrease – to inˈcrease</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <div class="card ex" id="pr0">
+    <div class="ex-head"><div class="num">1a</div><div class="ins">Before you listen: how many syllables does each word have?</div></div>
+    <ol class="q">
+      <li><span class="tts">particularly</span> → <select class="gap" data-a="5" data-opts="1,2,3,4,5,6"></select> syllables</li>
+      <li><span class="tts">relax</span> → <select class="gap" data-a="2" data-opts="1,2,3,4,5,6"></select> syllables</li>
+      <li><span class="tts">activities</span> → <select class="gap" data-a="4" data-opts="1,2,3,4,5,6"></select> syllables</li>
+      <li><span class="tts">imagination</span> → <select class="gap" data-a="5" data-opts="1,2,3,4,5,6"></select> syllables</li>
+      <li><span class="tts">education</span> → <select class="gap" data-a="4" data-opts="1,2,3,4,5,6"></select> syllables</li>
+      <li><span class="tts">illiterate</span> → <select class="gap" data-a="4" data-opts="1,2,3,4,5,6"></select> syllables</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="pr1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Predict where the main stress comes in each word. Then listen and click the stressed syllable.</div></div>
+    <div class="sw-row">
+      <span class="sw" data-s="par,tic,u,lar,ly" data-k="1" data-w="particularly"></span>
+      <span class="sw" data-s="re,lax" data-k="1" data-w="relax"></span>
+      <span class="sw" data-s="ac,tiv,i,ties" data-k="1" data-w="activities"></span>
+      <span class="sw" data-s="i,mag,i,na,tion" data-k="3" data-w="imagination"></span>
+      <span class="sw" data-s="ed,u,ca,tion" data-k="2" data-w="education"></span>
+      <span class="sw" data-s="il,lit,er,ate" data-k="1" data-w="illiterate"></span>
+    </div>
+    <p class="small muted">Extension: work in pairs and take turns to read the words aloud.</p>
+  </div>
+
+  <div class="card" id="pr2box">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Take turns to read these extracts aloud. <b>Exaggerate</b> the stress on the words in <i>italics</i> to make it very clear.<small>Your partner listens and checks that you put the stress on the correct syllable.</small></div></div>
+    <button class="btn" id="stressToggle">👁 Show the stress</button>
+    <ol class="q" id="pr2"></ol>
+    <div class="rec" id="rec"><span class="dot"></span><button class="btn" id="recBtn">🎙️ Record yourself</button><button class="btn" id="playBtn" disabled>▶️ Play back</button><span class="small muted" id="recMsg">Record yourself and compare with the model.</span></div>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">3</div><div class="ins">Pronounce the words in this list, stressing the marked syllables. Say them as if you are <b>emphasising</b> them. Then listen and check.<small>We only exaggerate for practice. In normal speech the stress is less strong.</small></div></div>
+    <div class="chips" id="pr3"></div>
+    <button class="btn" id="pr3all">▶️ Play all</button>
+    <h4>➕ Extension: make your own sentences using words from this list.</h4>
+    <textarea placeholder="My parents think it's important to…"></textarea>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">4–5</div><div class="ins">Take turns to read these sentences aloud. Are they true or false for you? Give reasons.</div></div>
+    <div class="statements" id="pr4"></div>
+    <div class="tnote">Round up by asking students to volunteer sentences that are true for them. Use their answers to start short class discussions, e.g. how much they enjoyed their secondary education.</div>
+  </div>
+
+  <div class="card ex" id="pr6">
+    <div class="ex-head"><div class="num">+</div><div class="ins">Bonus: graph words for Writing Task 1. Click the stressed syllable.</div></div>
+    <div class="sw-row">
+      <span class="sw" data-s="dra,mat,ic" data-k="1" data-w="dramatic"></span>
+      <span class="sw" data-s="grad,u,al" data-k="0" data-w="gradual"></span>
+      <span class="sw" data-s="fluc,tu,ate" data-k="0" data-w="fluctuate"></span>
+      <span class="sw" data-s="sig,nif,i,cant" data-k="1" data-w="significant"></span>
+      <span class="sw" data-s="per,cen,tage" data-k="1" data-w="percentage"></span>
+      <span class="sw" data-s="ap,prox,i,mate,ly" data-k="1" data-w="approximately"></span>
+      <span class="sw" data-s="en,rol,ment" data-k="1" data-w="enrolment"></span>
+      <span class="sw" data-s="un,em,ploy,ment" data-k="2" data-w="unemployment"></span>
+      <span class="sw" data-s="con,sid,er,a,ble" data-k="1" data-w="considerable"></span>
+      <span class="sw" data-s="re,spec,tive,ly" data-k="1" data-w="respectively"></span>
+    </div>
+  </div>
+
+  <div class="card ex" id="pr7">
+    <div class="ex-head"><div class="num">+</div><div class="ins">Bonus: noun or verb? Choose the correct stress.<small>Nouns are stressed on the 1st syllable (ˈincrease); verbs on the 2nd (inˈcrease).</small></div></div>
+    <ol class="q">
+      <li>There was a sharp ____ in sales. <div class="mcq" data-a="0"><button class="opt">IN-crease (noun)</button><button class="opt">in-CREASE (verb)</button></div></li>
+      <li>Student numbers ____ slightly. <div class="mcq" data-a="1"><button class="opt">DE-creased (noun)</button><button class="opt">de-CREASED (verb)</button></div></li>
+      <li>Sales hit a ____ high in 2012. <div class="mcq" data-a="0"><button class="opt">RE-cord (noun)</button><button class="opt">re-CORD (verb)</button></div></li>
+      <li>The table ____ the data for five countries. <div class="mcq" data-a="1"><button class="opt">PRE-sents (noun)</button><button class="opt">pre-SENTS (verb)</button></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= WRITING THEORY ================= -->
+<section class="page" id="p-wtheory">
+  <div class="sec-head">
+    <div class="kicker">Writing Task 1 · Theory</div>
+    <h2>Describing trends in graphs</h2>
+    <p>IELTS Writing Task 1: 20 minutes, at least 150 words. Summarise the information, select the main features and make comparisons where relevant.</p>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">Structure</span>
+    <div class="grid3">
+      <div><h4>① Introduction</h4><p class="small">Paraphrase the task: <i class="tts">The graph shows / illustrates / gives information about…</i></p></div>
+      <div><h4>② Overview</h4><p class="small">The 2–3 main trends, <b>no numbers</b>: <i class="tts">Overall, there was an upward trend in…</i></p></div>
+      <div><h4>③ Body 1</h4><p class="small">Details of group / period 1 with figures.</p></div>
+      <div><h4>④ Body 2</h4><p class="small">Details of group / period 2 with figures and comparisons.</p></div>
+    </div>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">Trend vocabulary</span>
+    <h3>Up, down, peak, stable, fluctuate</h3>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Trend</th><th>Verbs</th><th>Nouns</th></tr>
+      <tr><td>↗ Up</td><td class="tts">increase, rise (rose, risen), grow, climb, go up</td><td class="tts">an increase, a rise, growth</td></tr>
+      <tr><td>↘ Down</td><td class="tts">decrease, fall (fell, fallen), decline, drop, go down</td><td class="tts">a decrease, a fall, a decline, a drop</td></tr>
+      <tr><td>⛰ Highest point</td><td class="tts">peak at, reach a peak of</td><td class="tts">a peak</td></tr>
+      <tr><td>➖ No change</td><td class="tts">remain stable, stay the same, level off</td><td class="tts">a period of stability</td></tr>
+      <tr><td>〰 Up and down</td><td class="tts">fluctuate</td><td class="tts">a fluctuation</td></tr>
+    </table></div>
+    <p class="small muted">Good English style avoids repeating the same word too often. That's why there are so many synonyms.</p>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">How big is the change?</span>
+    <h3>Adjectives (+ noun) ↔ Adverbs (+ verb)</h3>
+    <div class="scale">
+      <div style="background:#9ccfc8">slight<small>slightly</small></div>
+      <div style="background:#5fb5aa">gradual / steady<small>gradually · steadily</small></div>
+      <div style="background:#2e9a8d">significant<small>significantly</small></div>
+      <div style="background:#0f7d71">sharp / rapid<small>sharply · rapidly</small></div>
+      <div style="background:#0a5a52">dramatic<small>dramatically</small></div>
+    </div>
+    <div class="grid2">
+      <div>
+        <h4>🅝 Noun phrase</h4>
+        <p class="tts">There was <b>a slight increase</b> in student numbers between January and March.</p>
+        <p class="small muted">There was / has been + a / an + <b>adjective</b> + <b>noun</b> + in + what changed</p>
+      </div>
+      <div>
+        <h4>🅥 Verb phrase</h4>
+        <p class="tts">Student numbers <b>increased slightly</b> between January and March.</p>
+        <p class="small muted">Subject + <b>verb</b> + <b>adverb</b></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card theory">
+      <span class="tag">Tenses</span>
+      <h3>Past simple or present perfect?</h3>
+      <ul>
+        <li><b>Past simple</b>: the trend <b>ended in the past</b> (finished time):<br><i class="tts">Funding rose from 3.6 to 9.7 billion dollars between 1996 and 2008.</i></li>
+        <li><b>Present perfect</b>: the trend continues <b>up to the present</b> (to the present / now / since…):<br><i class="tts">World illiteracy has fallen from 37 percent in 1970 to 18 percent now.</i></li>
+        <li>Describing the graph itself: <b>present simple</b>: <i class="tts">The graph shows…</i></li>
+      </ul>
+    </div>
+    <div class="card theory">
+      <span class="tag">Prepositions</span>
+      <h3>Key prepositions</h3>
+      <ul class="small">
+        <li class="tts"><b>from</b> 90 <b>to</b> 100: the figures at the start and end</li>
+        <li class="tts">rose <b>by</b> 10: how much it changed</li>
+        <li class="tts">an increase <b>of</b> 10 students: the size of the change</li>
+        <li class="tts">peaked <b>at</b> 225: the level at the top</li>
+        <li class="tts">an increase <b>in</b> sales: what changed</li>
+        <li class="tts"><b>in</b> June, <b>in</b> 2009: months and years</li>
+        <li class="tts"><b>between</b> March <b>and</b> June · <b>from</b> June <b>to</b> August</li>
+        <li class="tts"><b>over</b> / <b>during</b> the year: the whole period</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tnote">Before students write, ask them to draw arrows ↗ ↘ on the graph and name each section (a slight increase, a dramatic rise…). Reading the graph first stops 4.0–5.0 students from feeling overwhelmed.</div>
+</section>
+
+<!-- ================= WRITING PRACTICE ================= -->
+<section class="page" id="p-write">
+  <div class="sec-head">
+    <div class="kicker">Writing Task 1 · Practice</div>
+    <h2>Describing graphs and charts</h2>
+    <p>Do each exercise, then click <b>Check</b>. Sometimes more than one answer is possible.</p>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">🔥</div><div class="ins">Warmer: work in small groups. In your country, do you think these are rising or falling?</div></div>
+    <div class="statements" id="warmW"></div>
+  </div>
+
+  <div class="card ex" id="w0">
+    <div class="ex-head"><div class="num">1a</div><div class="ins">Before you start: look at the graph and the words in the box.</div></div>
+    <p><b>Say the names of the months</b> on the horizontal axis (click to check):</p>
+    <div class="chips" id="months"></div>
+    <ol class="q">
+      <li>Which word in the box is a synonym of <b>increase</b>? <div class="mcq" data-a="3"><button class="opt">decrease</button><button class="opt">fall</button><button class="opt">peak</button><button class="opt">rise</button></div></li>
+      <li>Which word in the box is a synonym of <b>decrease</b>? <div class="mcq" data-a="1"><button class="opt">rise</button><button class="opt">fall</button><button class="opt">peak</button><button class="opt">increase</button></div></li>
+      <li>Which other word (not in the box) also means <b>decrease</b>? <div class="mcq" data-a="0"><button class="opt">decline</button><button class="opt">climb</button><button class="opt">soar</button></div></li>
+      <li>By elimination, what does <b>peak</b> mean? <div class="mcq" data-a="0"><button class="opt">the highest point</button><button class="opt">the lowest point</button><button class="opt">no change</button></div></li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Complete the phrases that describe the trends on the line graph with words from the box. Sometimes more than one word is possible.</div></div>
+    <div class="box-word"><span class="tts">decrease</span><span class="tts">fall</span><span class="tts">increase</span><span class="tts">peak</span><span class="tts">rise</span></div>
+    <div class="chart-wrap" id="chLees"></div>
+    <ol class="q">
+      <li>Jan → Mar: a slight <span class="eg">increase</span></li>
+      <li>Mar → Jun: a dramatic <input class="gap" data-a="rise|increase"></li>
+      <li>June: a <input class="gap" data-a="peak"></li>
+      <li>Jun → Aug: a sharp <input class="gap" data-a="fall|decrease"></li>
+      <li>Aug → Dec: a gradual <input class="gap" data-a="decrease|fall"></li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Complete this paragraph about the graph using words and phrases from Exercise 1.</div></div>
+    <p style="line-height:2.2">The graph shows the changes in student numbers at Lees College over a one-year period. Between January and March, there was <span class="eg">a slight increase</span> in student numbers. This was followed by a <input class="gap" size="14" data-a="dramatic rise|dramatic increase"> in numbers over the next three months. In June, enrolments reached a <input class="gap" data-a="peak">. After that, there was a <input class="gap" size="14" data-a="sharp fall|sharp decrease"> in numbers. Finally, there was a <input class="gap" size="14" data-a="gradual decrease|gradual fall"> in numbers from August to December. Over the year, there was a lot of fluctuation in the numbers.</p>
+  </div>
+
+  <div class="card ex" id="w3">
+    <div class="ex-head"><div class="num">3</div><div class="ins">Complete these sentences based on Exercise 2 using verb phrases.<small>Verb (past simple) + adverb, e.g. Student numbers <b>increased slightly</b> between January and March.</small></div></div>
+    <ol class="q">
+      <li>Over the next three months, numbers <input class="gap" size="16" data-a="rose dramatically|increased dramatically|grew dramatically|rose sharply|increased sharply">.</li>
+      <li>Enrolments <input class="gap" data-a="peaked|reached a peak"> in June.</li>
+      <li>After that, numbers <input class="gap" size="16" data-a="fell sharply|decreased sharply|dropped sharply|declined sharply">.</li>
+      <li>Finally, numbers <input class="gap" size="16" data-a="decreased gradually|fell gradually|declined gradually|dropped gradually"> from August to December.</li>
+      <li>The numbers <input class="gap" data-a="fluctuated"> over the year.</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w4">
+    <div class="ex-head"><div class="num">4</div><div class="ins">Complete these sentences using <i>from, to, of</i> or <i>at</i>.</div></div>
+    <ol class="q">
+      <li>Between January and March, student numbers increased slightly <span class="eg">from</span> 90 <span class="eg">to</span> 100.</li>
+      <li>Between January and March, there was a slight increase <select class="gap" data-a="of" data-opts="from,to,of,at"></select> ten students.</li>
+      <li>In June, numbers peaked <select class="gap" data-a="at" data-opts="from,to,of,at"></select> 225 students.</li>
+      <li>From June to August, numbers fell <select class="gap" data-a="to" data-opts="from,to,of,at"></select> 120 students.</li>
+      <li>Numbers fell <select class="gap" data-a="from" data-opts="from,to,of,at"></select> 120 in August <select class="gap" data-a="to" data-opts="from,to,of,at"></select> 90 in December.</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w5">
+    <div class="ex-head"><div class="num">5–6</div><div class="ins">Complete the description of the trend in graph A, then choose the correct overview.</div></div>
+    <div class="chart-wrap" id="chIllit"></div>
+    <p style="line-height:2.2">The graph shows that the percentage of people in the world who cannot read and write has <input class="gap" data-a="fallen|decreased|dropped|declined|gone down"> from 37 percent in 1970 to 18 percent now. However, from 1970 to 2002, the decline was <input class="gap" size="14" data-a="more rapid|faster|steeper|sharper|greater|more dramatic|more significant|quicker|bigger|larger"> than it has been between 2002 and the present day.</p>
+    <h4>Exercise 6 · Overview</h4>
+    <p>Overall, there has been ____ trend in world illiteracy over the past 40 years.</p>
+    <div class="mcq" data-a="1"><button class="opt">an upward</button><button class="opt">a downward</button><button class="opt">a stable</button></div>
+    <p class="small muted">💡 It is important to include an overview of the graph or chart. This usually comes at the end of your answer, though it may fit somewhere else, such as after the introduction.</p>
+  </div>
+
+  <div class="card ex" id="w7">
+    <div class="ex-head"><div class="num">7</div><div class="ins">Complete the description and overview of chart B.</div></div>
+    <div class="chart-wrap" id="chFund"></div>
+    <p style="line-height:2.2">According to the chart, the amount of money received by schools in Australia <input class="gap" data-a="rose|increased|grew|climbed|went up"> from 3.6 to 6 billion dollars between 1996 and 2003. It then <input class="gap" data-a="rose|increased|grew|climbed|went up|jumped|continued to rise|continued to increase"> to 9.7 billion dollars in 2008. There was a general <input class="gap" data-a="upward"> trend in government funding between 1996 and 2008.</p>
+  </div>
+
+  <div class="card ex" id="w8">
+    <div class="ex-head"><div class="num">8</div><div class="ins">Look at the graph, chart and descriptions in Exercises 5, 6 and 7 again and answer these questions.</div></div>
+    <ol class="q">
+      <li>Which graph/chart shows a trend that began in the past and goes up to the present?
+        <div class="mcq" data-a="0"><button class="opt">Graph A – World illiteracy</button><button class="opt">Chart B – School funding</button></div></li>
+      <li>Which graph/chart shows a trend that ended in the past?
+        <div class="mcq" data-a="1"><button class="opt">Graph A – World illiteracy</button><button class="opt">Chart B – School funding</button></div></li>
+      <li>Which tenses are used in each graph/chart?
+        <div class="mcq" data-a="0"><button class="opt">A: present perfect · B: past simple</button><button class="opt">A: past simple · B: present perfect</button><button class="opt">A &amp; B: present simple</button></div></li>
+      <li>Why are the tenses different?
+        <details class="reveal"><summary>Show answer</summary><div>Graph A continues <b>up to the present</b> (“now”, “the present day”), so we use the <b>present perfect</b> (<i>has fallen</i>). Chart B shows a period that <b>finished in the past</b> (1996–2008), so we use the <b>past simple</b> (<i>rose, increased</i>).</div></details></li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w9">
+    <div class="ex-head"><div class="num">9</div><div class="ins">Look at this graph and complete the summary by putting the verbs in brackets into the correct tense.</div></div>
+    <div class="chart-wrap" id="chUnemp"></div>
+    <div style="line-height:2.3">
+      <p>The graph <span class="eg">gives</span> (give) information about unemployment among college graduates and high-school leavers. It <input class="gap" data-a="shows"> (show) the trends between 2000 and the present day.</p>
+      <p>These trends <input class="gap" size="14" data-a="have followed"> (follow) a similar pattern since 2000. However, more high-school leavers <input class="gap" size="16" data-a="have always been"> (always be) unemployed than graduates.</p>
+      <p>In 2000, 1.5 percent of graduates and 3 percent of school leavers <input class="gap" size="14" data-a="did not have|didn't have"> (not have) a job. Between 2000 and 2003, these percentages <input class="gap" data-a="rose"> (rise) to 3 and 5.5 respectively. After that, there was a gradual fall in numbers until 2006, when figures <input class="gap" data-a="remained"> (remain) stable for a year.</p>
+      <p>Since 2007, the percentage of unemployed high-school leavers <input class="gap" data-a="has risen"> (rise) dramatically and reached 10 percent. Although the figure for graduates is lower, it <input class="gap" size="16" data-a="has also increased"> (also increase) to 4 percent.</p>
+      <p>Overall, there <input class="gap" data-a="has been"> (be) an upward trend in unemployment rates for young students. However, the difference between school leavers and graduates <input class="gap" size="14" data-a="has become"> (become) much greater in recent years.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">10</div><div class="ins">Work in pairs. Look at the Writing task below and answer the questions.</div></div>
+    <div class="cue" style="margin-bottom:12px">
+      <p style="margin:0" class="tts"><i>The graph below shows the number of library books read by boys and girls at Starmouth School from 2009 to the present.</i></p>
+      <p style="margin:6px 0 0" class="tts"><i>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></p>
+    </div>
+    <div class="chart-wrap" id="chLib"></div>
+    <ol class="q">
+      <li>What does the graph show? <details class="reveal"><summary>Hint</summary><div>The number of library books read by boys and girls at Starmouth School from 2009 to the present (2012).</div></details></li>
+      <li>Which key trends should you describe? <details class="reveal"><summary>Hint</summary><div>Girls: a slight increase (2009–2010), then a sharp, continuous rise to 140 now. Boys: an increase of 30 to 80 books, a gradual rise to a peak of 100 in 2011, then a fall back to 80.</div></details></li>
+      <li>What comparisons will you make? <details class="reveal"><summary>Hint</summary><div>In 2009 boys read twice as many books as girls (50 vs 25). In 2011 the figures were the same (100). Now girls read far more than boys (140 vs 80).</div></details></li>
+      <li>How many paragraphs will you need? <details class="reveal"><summary>Hint</summary><div>Four: introduction, overview, boys, girls (or 2009–2011, then 2011–now).</div></details></li>
+      <li>What will your overview include? <details class="reveal"><summary>Hint</summary><div>Overall, there was a strong upward trend in the number of books read by girls. Although boys read more than girls in 2009, their reading fell below the level of girls by the end of the period.</div></details></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">11</div><div class="ins">Now work alone and write your summary. You should write at least 150 words.</div></div>
+    <textarea id="essay" style="min-height:260px" placeholder="The line graph illustrates…"></textarea>
+    <p>Word count: <span class="wc" id="wc">0</span> / 150</p>
+    <div class="check-list small">
+      <b>✅ Checklist</b>
+      <label><input type="checkbox"> The introduction paraphrases the task</label>
+      <label><input type="checkbox"> An overview with the main trends (no numbers)</label>
+      <label><input type="checkbox"> Figures with correct prepositions (from…to, at, by, of)</label>
+      <label><input type="checkbox"> Both noun phrases AND verb phrases</label>
+      <label><input type="checkbox"> Present perfect for trends up to now</label>
+      <label><input type="checkbox"> At least one comparison (whereas, while, twice as many as)</label>
+      <label><input type="checkbox"> Adverbs spelled correctly (gradually, dramatically…)</label>
+    </div>
+    <details class="reveal"><summary>Model answer</summary><div>
+      <p><button class="say" data-say-id="model"></button> <span class="small muted">Listen to the model answer</span></p>
+      <div id="model">
+      <p>The line graph illustrates how many library books were read by male and female students at Starmouth School from 2009 to the present.</p>
+      <p><span class="hl">Overall</span>, there <span class="hl">has been a strong upward trend</span> in the number of books read by girls, <span class="hl">whereas</span> the figure for boys increased at first but then fell. <span class="hl">Although</span> boys read more books than girls in 2009, girls are now reading <span class="hl">considerably more</span> than boys.</p>
+      <p>In 2009, boys read 50 books, which was <span class="hl">twice as many as</span> girls. Between 2009 and 2010, there was <span class="hl">an increase of</span> 30 in the number of books read by boys, <span class="hl">followed by</span> <span class="hl">a gradual rise</span> to <span class="hl">a peak of</span> 100 in 2011. However, the figure then <span class="hl">fell back to</span> 80 in 2012.</p>
+      <p><span class="hl">In contrast</span>, girls' reading <span class="hl">increased slightly</span> from 25 to 40 books in 2010, before <span class="hl">rising sharply</span> to 100 in 2011, the same figure as boys. Since then, the number <span class="hl">has continued to climb</span>, and it now <span class="hl">stands at</span> 140, which is 60 books more than the figure for boys.</p>
+      </div>
+      <p class="small muted">≈ 175 words</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- ================= GRAMMAR ================= -->
+<section class="page" id="p-grammar">
+  <div class="sec-head">
+    <div class="kicker">Key grammar</div>
+    <h2>Prepositions to describe graphs</h2>
+    <p>Small words, but very common mistakes in Writing Task 1.</p>
+  </div>
+  <div class="card theory">
+    <span class="tag">Summary</span>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Preposition</th><th>Use</th><th>Example</th></tr>
+      <tr><td><b>in</b></td><td>particular months and years</td><td class="tts">Sales peaked in March. · in 2009</td></tr>
+      <tr><td><b>over / during</b></td><td>a whole time period</td><td class="tts">over a one-year period · during the year</td></tr>
+      <tr><td><b>between … and / from … to</b></td><td>a period of time</td><td class="tts">between March and June · from June to September</td></tr>
+      <tr><td><b>in</b> (+ noun)</td><td>what has changed</td><td class="tts">a sharp decrease in sales</td></tr>
+      <tr><td><b>by</b></td><td>how much something has risen or fallen</td><td class="tts">Sales rose by 25 units.</td></tr>
+      <tr><td><b>from … to</b></td><td>the figures at the start and end of a trend</td><td class="tts">rose from 95 units to 125</td></tr>
+      <tr><td><b>at</b></td><td>a level at the top, or a stable level</td><td class="tts">peaked at 8,000 · remained stable at five million</td></tr>
+      <tr><td><b>of</b></td><td>the size of a change (after a noun)</td><td class="tts">an increase of ten students</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card ex" id="g1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Look at the graph on ebook sales and the sentences (a–h) that describe it. Then answer the questions.</div></div>
+    <div class="chart-wrap" id="chEbook"></div>
+    <ol type="a" class="q small">
+      <li class="tts">The graph shows ebook sales over a one-year period.</li>
+      <li class="tts">During the year, ebook sales fluctuated.</li>
+      <li class="tts">Sales rose sharply from 95 units in January to 125 in March.</li>
+      <li class="tts">Sales peaked in March and in September.</li>
+      <li class="tts">Sales fell between March and June.</li>
+      <li class="tts">From June to September, sales rose by 25 units.</li>
+      <li class="tts">There was a sharp decrease in sales after September.</li>
+      <li class="tts">Overall, sales fell in 2009.</li>
+    </ol>
+    <ol class="q">
+      <li>Which preposition is used with particular months and years? <div class="mcq" data-a="2"><button class="opt">at</button><button class="opt">on</button><button class="opt">in</button><button class="opt">by</button></div></li>
+      <li>Which prepositions are used to cover a whole time period? <div class="mcq" data-a="0"><button class="opt">over, during</button><button class="opt">at, by</button><button class="opt">of, in</button></div></li>
+      <li>Which prepositions are used with a period of time in months? <div class="mcq" data-a="1"><button class="opt">at … on</button><button class="opt">between … and, from … to</button><button class="opt">by … of</button></div></li>
+      <li>Which preposition is used with a noun to say what has changed? <div class="mcq" data-a="1"><button class="opt">of</button><button class="opt">in</button><button class="opt">at</button><button class="opt">by</button></div></li>
+      <li>Which preposition is used to say how much something has risen or fallen? <div class="mcq" data-a="3"><button class="opt">at</button><button class="opt">in</button><button class="opt">over</button><button class="opt">by</button></div></li>
+      <li>Which prepositions are used to state the figures at the start and end of a trend? <div class="mcq" data-a="2"><button class="opt">over … during</button><button class="opt">at … by</button><button class="opt">from … to</button></div></li>
+    </ol>
+    <details class="reveal"><summary>Where are they in the sentences?</summary><div>1 in (d, h) · 2 over / during (a, b) · 3 from … to; between … and (e, f) · 4 in (g) · 5 by (f) · 6 from … to (c)</div></details>
+  </div>
+
+  <div class="card ex" id="g2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Complete the sentences describing the graph with the prepositions in the box.</div></div>
+    <button class="btn" id="coverBtn">🙈 Cover the graph</button>
+    <p class="small muted" id="coverTip" style="display:none">The graph is covered! Can you describe the data from memory? Try: <i>Sales rose sharply from … to …</i></p>
+    <div class="box-word"><span>at</span><span>between</span><span>by</span><span>during</span><span>from</span><span>in</span><span>over</span><span>to</span></div>
+    <div class="chart-wrap" id="chHP"></div>
+    <p><b>The trend for the book sales:</b></p>
+    <ol class="q" style="line-height:2.2">
+      <li>rose sharply <span class="eg">from</span> 2,000 in June <input class="gap" data-a="to"> 8,000 in July.</li>
+      <li>peaked <input class="gap" data-a="at"> 8,000 in July.</li>
+      <li>fell <input class="gap" data-a="by"> 1,000 in August.</li>
+      <li>dropped sharply <input class="gap" data-a="to"> 5,000 <input class="gap" data-a="over|during"> the next month.</li>
+      <li>fell <input class="gap" data-a="from"> 5,000 to 4,000 in October.</li>
+      <li>fluctuated <input class="gap" data-a="between"> June and October 2009.</li>
+    </ol>
+    <div class="tnote">The Teacher's Book key gives “by” for item 5, but with the figures “5,000 to 4,000” only “from” is correct. “By” works only with the size of the change: “fell by 1,000 to 4,000”. You could use this as a discussion point: ask students to rewrite the sentence with “by”.</div>
+  </div>
+
+  <div class="card ex" id="g3">
+    <div class="ex-head"><div class="num">3</div><div class="ins">IELTS candidates often make mistakes using prepositions to describe graphs. Correct the <u>underlined</u> mistakes.<small>Type the correct word(s) in the box.</small></div></div>
+    <ol class="q" style="line-height:2.2">
+      <li>For the 14–24 age group, attendance reached a peak <u>as</u> 95% in 1996. → <span class="eg">at</span></li>
+      <li>Exam results were high <u>on</u> January and after that month, they fell. → <input class="gap" data-a="in"></li>
+      <li>In 2050, the percentage will <u>fall down to</u> 0.9 billion again. → <input class="gap" data-a="fall to|drop to|decrease to|decline to"></li>
+      <li><u>During</u> 2000 to 2005, profits remained stable at five million dollars. → <input class="gap" data-a="from"></li>
+      <li>The trend decreases gradually from 2006 and ends at just over 70% <u>__</u> 2010. → <input class="gap" data-a="in"></li>
+      <li>From the chart, we can see there is an increase <u>of</u> years of schooling. → <input class="gap" data-a="in"></li>
+    </ol>
+    <p class="small muted">Sentence 4 can also be corrected as <i>Between 2000 <b>and</b> 2005</i>.</p>
+  </div>
+</section>
+
+<!-- ================= SPELLING ================= -->
+<section class="page" id="p-spell">
+  <div class="sec-head">
+    <div class="kicker">Spelling</div>
+    <h2>Forming adverbs from adjectives</h2>
+    <p>Adverbs go with verbs: <i>increased <b>slightly</b></i>. Adjectives go before nouns: <i>a <b>slight</b> increase</i>. You lose marks for misspelling in the Listening and Reading papers too!</p>
+  </div>
+
+  <div class="card ex" id="s0">
+    <div class="ex-head"><div class="num">🔥</div><div class="ins">Warmer: complete the second sentence so it means the same as the first.</div></div>
+    <p class="tts">There was a quick rise in the number of students.</p>
+    <p>The number of students rose <input class="gap" data-a="quickly">.</p>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">Rules</span>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Rule</th><th>Examples</th></tr>
+      <tr><td>In most cases, add <b>-ly</b></td><td class="tts">slight → slightly, sharp → sharply, first → firstly</td></tr>
+      <tr><td>Adjective ends in <b>-l</b> → <b>-lly</b></td><td class="tts">gradual → gradually, hopeful → hopefully, careful → carefully</td></tr>
+      <tr><td>Ends in <b>-y</b> → <b>-ily</b></td><td class="tts">steady → steadily, easy → easily, happy → happily</td></tr>
+      <tr><td>Ends in <b>-le</b>: replace the final <b>-e</b> with <b>-y</b> (→ -bly, -tly)</td><td class="tts">considerable → considerably, terrible → terribly, gentle → gently</td></tr>
+      <tr><td>Ends in <b>-ic</b> → <b>-ically</b></td><td class="tts">dramatic → dramatically, basic → basically</td></tr>
+    </table></div>
+    <p class="small muted">⚠️ Exceptions: <i>fast → fast</i>, <i>good → well</i>, <i>public → publicly</i>, <i>extreme → extremely</i> (keep the -e).</p>
+  </div>
+
+  <div class="card ex" id="s1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Match the rules for forming adverbs from adjectives (1–5) with the examples (a–e).</div></div>
+    <p class="small"><b>a</b> happy → happily · <b>b</b> terrible → terribly · <b>c</b> first → firstly · <b>d</b> basic → basically · <b>e</b> hopeful → hopefully</p>
+    <ol class="q">
+      <li>In most cases, add -ly. <span class="eg">c</span></li>
+      <li>If an adjective ends in -l, the adverb ends -lly. <select class="gap" data-a="e" data-opts="a,b,d,e"></select></li>
+      <li>If the adjective ends in -y, the adverb ends -ily. <select class="gap" data-a="a" data-opts="a,b,d,e"></select></li>
+      <li>Replace a final -e with -ly. <select class="gap" data-a="b" data-opts="a,b,d,e"></select></li>
+      <li>Add -ally if the adjective ends in -ic. <select class="gap" data-a="d" data-opts="a,b,d,e"></select></li>
+    </ol>
+    <h4>➕ Extension: write one more example for each rule.</h4>
+    <div class="notes-grid">
+      <div><label>Rule 1 (-ly)</label><input class="txt" placeholder="sharp → …"></div>
+      <div><label>Rule 2 (-lly)</label><input class="txt" placeholder="gradual → …"></div>
+      <div><label>Rule 3 (-ily)</label><input class="txt" placeholder="steady → …"></div>
+      <div><label>Rule 4 (-e → -y)</label><input class="txt" placeholder="considerable → …"></div>
+      <div><label>Rule 5 (-ically)</label><input class="txt" placeholder="dramatic → …"></div>
+    </div>
+    <details class="reveal"><summary>Possible answers</summary><div>1 sharply, slightly, rapidly · 2 gradually, carefully, usefully · 3 steadily, easily, heavily · 4 considerably, gently, possibly · 5 dramatically, specifically, economically</div></details>
+  </div>
+
+  <div class="card ex" id="s2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Complete these sentences giving advice on Writing Task 1 by writing the adverb form of the adjective in brackets.</div></div>
+    <ol class="q" style="line-height:2.2">
+      <li>Always read the question <span class="eg">carefully</span> (careful).</li>
+      <li>The key points in the graph should be <input class="gap" data-a="clearly"> (clear) stated.</li>
+      <li>Your summary must be <input class="gap" data-a="factually"> (factual) accurate.</li>
+      <li>It is <input class="gap" data-a="extremely"> (extreme) important to include an overview in your answer.</li>
+      <li>Your reader should be able to follow your points <input class="gap" data-a="easily"> (easy).</li>
+      <li>Paragraphs help to show that the information is <input class="gap" data-a="logically"> (logic) organised.</li>
+      <li>Avoid using the same vocabulary <input class="gap" data-a="repetitively"> (repetitive).</li>
+      <li>Leave time to <input class="gap" data-a="thoroughly"> (thorough) check your spelling and punctuation.</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="s3">
+    <div class="ex-head"><div class="num">3</div><div class="ins">IELTS candidates often make mistakes forming and spelling adverbs and adjectives. Correct the <u>underlined</u> mistakes.</div></div>
+    <ol class="q" style="line-height:2.2">
+      <li>It then increased <u>gradualy</u> until 1996. → <span class="eg">gradually</span></li>
+      <li>The trend fell <u>steadly</u> from 1990 to 2010. → <input class="gap" data-a="steadily"></li>
+      <li>The graph shows the figures will rise <u>dramaticlly</u> in the future. → <input class="gap" data-a="dramatically"></li>
+      <li>It has been increasing <u>slighty</u> and will get higher. → <input class="gap" data-a="slightly"></li>
+      <li>There was a <u>gentley</u> decrease from 1990 to the present. → <input class="gap" data-a="gentle"></li>
+      <li>Spending on equipment rose <u>rapid</u>. → <input class="gap" data-a="rapidly"></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= GAME ================= -->
+<section class="page" id="p-game">
+  <div class="sec-head">
+    <div class="kicker">Vocabulary game</div>
+    <h2>Vocabulary game</h2>
+    <p>10 questions per round, chosen at random from the lesson's vocabulary bank.</p>
+  </div>
+  <div class="game">
+    <div class="mcq" style="justify-content:center" id="gmodes">
+      <button class="opt sel" data-m="listen">🎧 Listen &amp; choose</button>
+      <button class="opt" data-m="meaning">📖 Guess from the definition</button>
+      <button class="opt" data-m="gap">✏️ Complete the sentence</button>
+    </div>
+    <div class="progress"><i id="gprog"></i></div>
+    <div class="qbox" id="gbox"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>Interactive lesson based on <i>Complete IELTS Bands 4–5</i> (Speaking, Pronunciation, Writing Task 1, Key grammar, Spelling). Audio uses your browser's built-in voices. Chrome or Edge give the best quality.</footer>
+
+<!-- Flashcards -->
+<div class="modal" id="fcModal">
+  <div class="fc">
+    <div class="fc-card" id="fcCard">
+      <div class="fc-face" id="fcFront"></div>
+      <div class="fc-face fc-back" id="fcBack"></div>
+    </div>
+    <div class="fc-nav">
+      <button class="btn" id="fcPrev">◀ Prev</button>
+      <span id="fcPos"></span>
+      <button class="btn" id="fcShuffle">🔀</button>
+      <button class="btn" id="fcNext">Next ▶</button>
+      <button class="btn" id="fcClose">✕</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS={
+  read:["📚 Reading materials","#c2337a"],
+  study:["📝 Describing a book (Part 2)","#7c3aed"],
+  ideas:["💡 Ideas: reading & education (Part 3)","#0f8b7f"],
+  opinion:["🗣️ Opinions & reasons","#d97706"],
+  trend:["📈 Trend verbs & nouns","#2563eb"],
+  degree:["⚡ Degree of change (adj/adv)","#dc2626"],
+  graph:["📊 Graph & data language","#0891b2"],
+  link:["🔗 Comparing & linking","#65a30d"]
+};
+const RAW=[
+/* ---------- READING MATERIALS ---------- */
+["novel","noun, adj","/ˈnɒvl/","read",[
+ ["(noun) a long written story about imaginary people and events","tiểu thuyết","I'm reading a novel about a girl who travels back in time.|Harry Potter is a series of seven novels."],
+ ["(adjective) new, different and interesting","mới lạ, độc đáo","Learning science through comics is a novel idea."]],"read / write / publish a novel · a detective novel"],
+["fiction","noun","/ˈfɪkʃn/","read",[
+ ["books and stories about imaginary people and events","truyện hư cấu, văn học hư cấu","I prefer fiction because it lets me escape into another world.|Science fiction is very popular with teenagers."],
+ ["something that is invented and not true","điều bịa đặt","The idea that reading is only for clever people is pure fiction."]],"science fiction · crime fiction · fact and fiction"],
+["non-fiction","noun","/ˌnɒn ˈfɪkʃn/","read",[
+ ["books and articles about real facts, people and events","sách phi hư cấu (sách kiến thức, thực tế)","Most of the books I read for school are non-fiction.|My dad only reads non-fiction, especially history books."]],"non-fiction books"],
+["textbook","noun","/ˈtekstbʊk/","read",[
+ ["a book that teaches a particular subject, used especially in schools","sách giáo khoa, giáo trình","Our physics textbook has lots of clear diagrams.|We use the textbook Complete IELTS in our English class."]],"a maths / history textbook"],
+["article","noun","/ˈɑːtɪkl/","read",[
+ ["a piece of writing about a particular subject in a newspaper, magazine or website","bài báo, bài viết","I read an article about climate change for my geography project.|She wrote an article for the school magazine."],
+ ["(grammar) the words a, an and the","mạo từ","'The' is the definite article, and 'a' is the indefinite article."],
+ ["(formal) a particular item or separate thing","món đồ, vật phẩm","Several articles of clothing were left in the classroom."]],"read / write / publish an article · an article about / on something"],
+["journal","noun","/ˈdʒɜːnl/","read",[
+ ["a serious magazine or newspaper about a particular subject, especially an academic one","tạp chí chuyên ngành, tạp chí khoa học","I read journals to help me with my science projects.|Scientists publish their research in medical journals."],
+ ["a written record of the things you do, see or think each day","nhật ký","I keep a journal in English to practise my writing."]],"a scientific / academic journal · keep a journal"],
+["magazine","noun","/ˌmæɡəˈziːn/","read",[
+ ["a type of large thin book with paper covers, containing articles and photos, published every week or month","tạp chí","I prefer magazines to books.|My sister buys a fashion magazine every month."]],"a fashion / sports / science magazine"],
+["newspaper","noun","/ˈnjuːzpeɪpə(r)/","read",[
+ ["a set of printed pages containing news, articles and advertisements, published every day or week","báo (giấy)","My grandfather reads the newspaper every morning.|Fewer young people buy newspapers these days."]],"a daily / local newspaper · read something in the newspaper"],
+["e-book","noun","/ˈiː bʊk/","read",[
+ ["a book in electronic form that you read on a computer, tablet or phone","sách điện tử","E-books are cheaper and much easier to carry.|Ebook sales fluctuated during the year."]],"download / read an e-book"],
+["comic","noun, adj","/ˈkɒmɪk/","read",[
+ ["(noun) a magazine or book that tells stories through drawings","truyện tranh","Many teenagers love reading Japanese comics.|I learned a lot of English words from comics."],
+ ["(adjective) funny; making you laugh","hài hước","He gave a comic performance in the school play."]],"a comic book · comic strip"],
+["biography","noun","/baɪˈɒɡrəfi/","read",[
+ ["the story of a person's life written by somebody else","tiểu sử","I read a biography of Marie Curie for my chemistry assignment.|Biographies of famous people can be very inspiring."]],"autobiography = a life story written by the person themselves"],
+["autobiography","noun","/ˌɔːtəbaɪˈɒɡrəfi/","read",[
+ ["the story of a person's life, written by that person","tự truyện","In his autobiography, the footballer describes his childhood."]],"write an autobiography"],
+["encyclopedia","noun","/ɪnˌsaɪkləˈpiːdiə/","read",[
+ ["a book, set of books or website giving information about many subjects, usually in alphabetical order","bách khoa toàn thư","Students often use online encyclopedias to check facts."]],"an online encyclopedia"],
+["author","noun","/ˈɔːθə(r)/","read",[
+ ["a person who writes books, articles, etc.","tác giả","Who is your favourite author?|The author explains the topic in a very simple way."]],"a famous / best-selling author"],
+["genre","noun","/ˈʒɒnrə/","read",[
+ ["a particular type of literature, film or music with typical features","thể loại","Fantasy is my favourite genre.|Teenagers enjoy many different genres, from horror to romance."]],"a literary / film genre"],
+["chapter","noun","/ˈtʃæptə(r)/","read",[
+ ["a separate section of a book, usually with a number or title","chương (sách)","I read one chapter every night before bed.|Chapter 3 explains how to describe graphs."],
+ ["a particular period of time in a person's life or in history","giai đoạn, chương (cuộc đời)","Moving to a new school started a new chapter in my life."]],"the first / last chapter"],
+["bookworm","noun","/ˈbʊkwɜːm/","read",[
+ ["a person who likes reading very much","mọt sách","My best friend is a real bookworm – she reads three books a week."]],"informal, positive"],
+["page-turner","noun","/ˈpeɪdʒ tɜːnə(r)/","read",[
+ ["a book that is so exciting that you want to read it quickly","cuốn sách hấp dẫn, đọc không dừng được","The novel was a real page-turner; I finished it in two days."]],"informal · great for Speaking"],
+["paperback","noun","/ˈpeɪpəbæk/","read",[
+ ["a book with a thick paper cover","sách bìa mềm","Paperbacks are cheaper and lighter than hardbacks."]],"⇄ hardback (a book with a stiff cover)"],
+["audiobook","noun","/ˈɔːdiəʊbʊk/","read",[
+ ["a recording of a book being read aloud","sách nói","I listen to audiobooks on the bus to school."]],"listen to an audiobook"],
+["online","adj, adv","/ˌɒnˈlaɪn/","read",[
+ ["connected to or available through the internet","trực tuyến, trên mạng","I only read things on the Internet, especially online news.|Most students do their research online."]],"online news / articles · read something online"],
+["blog","noun","/blɒɡ/","read",[
+ ["a website where a person writes regularly about their life, opinions or a subject","blog, nhật ký mạng","She writes a travel blog in English.|I read a blog about learning languages."]],"write / read a blog · blogger"],
+
+/* ---------- PART 2: DESCRIBING A BOOK ---------- */
+["assignment","noun","/əˈsaɪnmənt/","study",[
+ ["a task or piece of work that a student is given to do","bài tập (được giao), bài luận","I have to get information from books to help me write my assignments.|Our history assignment is due on Friday."],
+ ["a job or duty that somebody is given","nhiệm vụ, công việc được giao","The journalist was sent on an assignment to Da Nang."]],"do / write / hand in an assignment"],
+["project","noun, verb","noun /ˈprɒdʒekt/ · verb /prəˈdʒekt/","study",[
+ ["(noun) a piece of work in which students research a subject and present the results","dự án, đề tài","I read journals to help me with my science projects.|Our group project is about plastic pollution."],
+ ["(verb) to estimate what the size, cost or amount of something will be in the future","dự báo, ước tính","The number of e-book readers is projected to rise by 2030."]],"a science / group project · Stress: ˈproject (n) – proˈject (v)"],
+["research","noun, verb","/rɪˈsɜːtʃ/ , /ˈriːsɜːtʃ/","study",[
+ ["(noun) a careful study of a subject in order to discover new facts or information","sự nghiên cứu","I did some research on the internet before writing my essay.|Research shows that reading improves concentration."],
+ ["(verb) to study something carefully to find out new facts","nghiên cứu, tìm hiểu","She is researching the history of her hometown."]],"do research on/into something · uncountable (NOT 'a research')"],
+["information","noun","/ˌɪnfəˈmeɪʃn/","study",[
+ ["facts or details about somebody or something","thông tin","The article gave me a lot of useful information.|The graph gives information about unemployment."]],"uncountable: NOT 'informations' · a piece of information"],
+["summary","noun","/ˈsʌməri/","study",[
+ ["a short statement that gives only the main points of something","bản tóm tắt","Write a summary of the graph in at least 150 words.|At the end of each chapter there is a short summary."]],"in summary · summarise (v)"],
+["subject","noun","/ˈsʌbdʒɪkt/","study",[
+ ["an area of knowledge studied in a school or college","môn học","Biology is my favourite subject.|I read a lot of books for my school subjects."],
+ ["a thing or person that is being discussed or written about","chủ đề","The subject of the article was online learning."]],"a school subject · on the subject of"],
+["informative","adj","/ɪnˈfɔːmətɪv/","study",[
+ ["giving useful information","cung cấp nhiều thông tin bổ ích","The article was very informative, with lots of facts and figures."]],"highly informative"],
+["fascinating","adj","/ˈfæsɪneɪtɪŋ/","study",[
+ ["extremely interesting and attractive","cực kỳ thú vị, cuốn hút","I found the book about the human brain absolutely fascinating."]],"absolutely fascinating"],
+["gripping","adj","/ˈɡrɪpɪŋ/","study",[
+ ["exciting or interesting in a way that keeps your attention","lôi cuốn, hấp dẫn","It was such a gripping story that I couldn't stop reading."]],"a gripping story / novel"],
+["inspiring","adj","/ɪnˈspaɪərɪŋ/","study",[
+ ["making you feel that you want to do something and can do it","truyền cảm hứng","Her biography is really inspiring – she never gave up."]],"inspire (v) · inspiration (n)"],
+["thought-provoking","adj","/ˈθɔːt prəvəʊkɪŋ/","study",[
+ ["making people think seriously about a particular subject","khiến người đọc suy ngẫm","The article was thought-provoking; it made me rethink how I use my phone."]],"a thought-provoking book / question"],
+["easy to follow","phrase","/ˌiːzi tə ˈfɒləʊ/","study",[
+ ["simple and clear, so that you understand it without difficulty","dễ hiểu, dễ theo dõi","The textbook is easy to follow because it has lots of pictures."]],"follow = understand (an explanation or a story)"],
+["attractive","adj","/əˈtræktɪv/","study",[
+ ["pleasant to look at","đẹp, bắt mắt","The book had an attractive cover, so I picked it up."],
+ ["having features that make something interesting or worth having","hấp dẫn (có lợi)","Free e-books are an attractive option for students."]],"an attractive offer / cover"],
+["recommend","verb","/ˌrekəˈmend/","study",[
+ ["to tell somebody that something is good or useful, or that somebody would be suitable","giới thiệu, đề xuất","My teacher recommended this book to me.|I'd recommend reading it to anyone who loves science."],
+ ["to advise somebody to do something","khuyên","Experts recommend that children read for at least 20 minutes a day."]],"recommend something to somebody · recommend + V-ing · recommendation (n)"],
+["borrow","verb","/ˈbɒrəʊ/","study",[
+ ["to take and use something that belongs to somebody else, and return it later","mượn","I borrowed the book from the school library.|Can I borrow your notes?"]],"borrow something from somebody ≠ lend something to somebody"],
+["library","noun","/ˈlaɪbrəri/","study",[
+ ["a building or room in which collections of books are kept for people to read or borrow","thư viện","I go to the library twice a week.|The graph shows the number of library books read by boys and girls."]],"⚠️ library ≠ bookshop (a shop that sells books)"],
+["skim","verb","/skɪm/","study",[
+ ["to read something quickly in order to get the main idea","đọc lướt (lấy ý chính)","I skimmed the article first to see if it was useful."],
+ ["to remove fat or other substances from the surface of a liquid","hớt (váng, bọt)","Skim the fat off the soup."]],"skim through something · skimming = a key Reading skill"],
+["scan","verb","/skæn/","study",[
+ ["to look quickly at a text in order to find particular information","đọc dò tìm (thông tin cụ thể)","I scanned the page for dates and numbers."],
+ ["to copy a document or picture into a computer using a special machine","quét, scan","Please scan your homework and send it to me."],
+ ["(medicine) to examine the inside of the body with a special machine","chụp chiếu (y tế)","The doctor scanned his brain."]],"scanning = a key Reading skill"],
+["flick through","phrasal verb","/ˌflɪk ˈθruː/","study",[
+ ["to turn the pages of a book or magazine quickly, looking at them briefly","lật qua, giở nhanh","I flicked through a magazine while I was waiting."]],"also: leaf through"],
+["take notes","phrase","/ˌteɪk ˈnəʊts/","study",[
+ ["to write down important information while you read or listen","ghi chép","I took notes on the key points while I was reading."]],"take notes on something · make notes (BrE)"],
+["take","verb","/teɪk/","study",[
+ ["to need a particular amount of time","mất (bao nhiêu thời gian)","It took me two weeks to read the whole book.|How long did it take you to finish it?"],
+ ["to remove something from a place","lấy","She took a book from the shelf."],
+ ["to do an exam or test","thi, làm bài kiểm tra","We will take the IELTS exam next year."]],"It takes/took (somebody) + time + to do something"],
+["concentrate","verb","/ˈkɒnsntreɪt/","study",[
+ ["to give all your attention to something","tập trung","I can't concentrate on my book when my phone is next to me."]],"concentrate on something · concentration (n)"],
+["knowledge","noun","/ˈnɒlɪdʒ/","study",[
+ ["the information, understanding and skills that you gain through education or experience","kiến thức, sự hiểu biết","Reading widely improves your general knowledge.|The book broadened my knowledge of history."]],"uncountable · gain / improve / broaden knowledge"],
+["relevant","adj","/ˈreləvənt/","study",[
+ ["closely connected with the subject you are discussing or the situation you are in","liên quan, phù hợp","Choose only information that is relevant to your assignment.|Make comparisons where relevant."]],"relevant to something · ⇄ irrelevant"],
+["discuss","verb","/dɪˈskʌs/","study",[
+ ["to talk about something with somebody, especially in order to decide something","thảo luận","We discussed the article in class.|Chatting online is more interesting than discussing something face to face."]],"⚠️ discuss something (NOT 'discuss about') · discussion (n)"],
+["enjoy","verb","/ɪnˈdʒɔɪ/","study",[
+ ["to get pleasure from something","thích, tận hưởng","I really enjoyed reading this book.|Children enjoy reading with their parents."]],"enjoy + V-ing · enjoyable (adj)"],
+["prefer","verb","/prɪˈfɜː(r)/","study",[
+ ["to like one thing or person better than another","thích hơn","I prefer magazines to books.|I prefer reading on paper rather than on a screen."]],"prefer A to B · prefer + V-ing / to V · preference (n)"],
+["useful","adj","/ˈjuːsfl/","study",[
+ ["that can help you to do or achieve what you want","hữu ích","The article was really useful for my presentation."]],"useful for / to somebody"],
+
+/* ---------- PART 3: IDEAS ---------- */
+["imagination","noun","/ɪˌmædʒɪˈneɪʃn/","ideas",[
+ ["the ability to create pictures or new ideas in your mind","trí tưởng tượng","Books are good for children's imagination.|Fantasy stories help to develop a child's imagination."]],"use your imagination · imaginative (adj) · imagine (v)"],
+["creativity","noun","/ˌkriːeɪˈtɪvəti/","ideas",[
+ ["the use of skill and imagination to produce something new","sự sáng tạo","Reading stories encourages creativity in young children."]],"creative (adj)"],
+["illiterate","adj","/ɪˈlɪtərət/","ideas",[
+ ["not able to read or write","mù chữ","No one wants to be illiterate when they grow up.|Some illiterate adults are ashamed to ask for help."],
+ ["knowing very little about a particular subject","không biết gì về (một lĩnh vực)","My grandparents are computer illiterate."]],"⇄ literate (able to read and write)"],
+["literacy","noun","/ˈlɪtərəsi/","ideas",[
+ ["the ability to read and write","khả năng đọc viết","The government is trying to improve literacy in rural areas.|Literacy skills are essential for most jobs."]],"literacy rate · digital literacy · ⇄ illiteracy"],
+["illiteracy","noun","/ɪˈlɪtərəsi/","ideas",[
+ ["the state of not being able to read or write","nạn mù chữ","World illiteracy has fallen from 37 percent in 1970 to 18 percent now."]],"adult illiteracy"],
+["education","noun","/ˌedʒuˈkeɪʃn/","ideas",[
+ ["a process of teaching, training and learning, especially in schools, to improve knowledge and develop skills","giáo dục, học vấn","Learning to read is part of our education.|I really enjoyed my secondary-school education."]],"primary / secondary / higher education · educational (adj)"],
+["secondary","adj","/ˈsekəndri/","ideas",[
+ ["connected with the education of children between the ages of 11 and 18","(thuộc) trung học","She teaches English at a secondary school."],
+ ["less important than something else","thứ yếu","For many students, reading for fun is secondary to homework."]],"secondary school · secondary education"],
+["essential","adj","/ɪˈsenʃl/","ideas",[
+ ["completely necessary; extremely important","thiết yếu, vô cùng cần thiết","In my view, reading is essential for children.|Reading skills are essential for success at school."]],"essential for / to something · It is essential that…"],
+["relax","verb","/rɪˈlæks/","ideas",[
+ ["to rest while you are doing something enjoyable, especially after work or effort","thư giãn","Reading at bedtime helps children relax.|I read novels to relax after school."],
+ ["to make a rule or control less strict","nới lỏng (quy định)","The school has relaxed its rules on mobile phones."]],"relaxing (adj) · relaxation (n)"],
+["calm down","phrasal verb","/ˌkɑːm ˈdaʊn/","ideas",[
+ ["to become or make somebody become quiet and less excited or upset","bình tĩnh lại, dịu xuống","Small children need to calm down at night, and reading is good for that."]],"calm (somebody) down"],
+["particularly","adv","/pəˈtɪkjələli/","ideas",[
+ ["especially; more than usual or more than others","đặc biệt là","They like to read with their parents, particularly at bedtime.|I'm not particularly interested in fashion magazines."]],"= especially"],
+["activity","noun","/ækˈtɪvəti/","ideas",[
+ ["a thing that you do for interest or pleasure, or to achieve a particular aim","hoạt động","Small children do a lot of activities during the day.|Reading is a quiet activity."]],"outdoor / after-school activities"],
+["vocabulary","noun","/vəˈkæbjələri/","ideas",[
+ ["all the words that a person knows or uses","vốn từ vựng","Reading is the best way to expand your vocabulary."]],"build / expand / improve your vocabulary"],
+["habit","noun","/ˈhæbɪt/","ideas",[
+ ["a thing that you do often and almost without thinking","thói quen","Parents should help children get into the habit of reading.|Using my phone in bed is a bad habit."]],"a reading habit · get into / break a habit"],
+["screen time","noun","/ˈskriːn taɪm/","ideas",[
+ ["time spent using a smartphone, computer, television, etc.","thời gian dùng thiết bị màn hình","Too much screen time can make it hard for teenagers to concentrate."]],"reduce / limit screen time"],
+["distraction","noun","/dɪˈstrækʃn/","ideas",[
+ ["a thing that takes your attention away from what you are doing","điều gây xao nhãng","Social media is a big distraction when you are trying to read."]],"distract (v) · distracted (adj)"],
+["attention span","noun","/əˈtenʃn spæn/","ideas",[
+ ["the length of time that a person can concentrate on something","khả năng duy trì sự chú ý","Some people believe short videos are reducing young people's attention span."]],"a short / long attention span"],
+["chatting","noun, verb","/ˈtʃætɪŋ/","ideas",[
+ ["talking in a friendly informal way; exchanging messages online","trò chuyện, nhắn tin","Chatting online is more interesting than discussing something face to face.|Many teenagers spend hours chatting with friends instead of reading."]],"chat (v, n) · chat with somebody"],
+["encourage","verb","/ɪnˈkʌrɪdʒ/","ideas",[
+ ["to persuade somebody to do something by making it easier or more attractive","khuyến khích","How can people be encouraged to read more?|Parents should encourage their children to read."],
+ ["to give somebody support or hope","động viên","My teacher encouraged me when I failed my first test."]],"encourage somebody to do something · encouragement (n)"],
+["motivate","verb","/ˈməʊtɪveɪt/","ideas",[
+ ["to make somebody want to do something, especially something that needs hard work","tạo động lực","Reading competitions can motivate students to read more books."]],"motivation (n) · motivated (adj)"],
+["benefit","noun, verb","/ˈbenɪfɪt/","ideas",[
+ ["(noun) an advantage that something gives you","lợi ích","One benefit of reading is that it improves your vocabulary."],
+ ["(verb) to be in a better position because of something","được lợi, hưởng lợi","Children benefit greatly from reading with their parents."]],"benefit from something · beneficial (adj)"],
+["entertainment","noun","/ˌentəˈteɪnmənt/","ideas",[
+ ["films, music, books, games, etc. used to entertain people","sự giải trí","Many adults choose TV for entertainment instead of books."]],"a form of entertainment"],
+["critical thinking","noun","/ˌkrɪtɪkl ˈθɪŋkɪŋ/","ideas",[
+ ["the process of thinking carefully about a subject in order to form a judgement","tư duy phản biện","Reading newspapers helps young people develop critical thinking."]],"develop critical thinking skills"],
+["broaden your horizons","idiom","/ˈbrɔːdn jɔː(r) həˈraɪznz/","ideas",[
+ ["to increase the range of your knowledge and experience","mở rộng tầm hiểu biết","Reading books about other cultures broadens your horizons."]],"great for Speaking Part 3"],
+["busy schedule","phrase","/ˈbɪzi ˈʃedjuːl/","ideas",[
+ ["a plan of work or activities with very little free time","lịch trình bận rộn","Many adults dislike reading because of their busy schedule.|I don't have time to read because my schedule is so busy."]],"a tight / busy schedule"],
+["struggle","verb, noun","/ˈstrʌɡl/","ideas",[
+ ["(verb) to try very hard to do something when it is difficult","chật vật, vật lộn","Adults who can't read often struggle to find a good job."],
+ ["(noun) something that is difficult for you to do","sự khó khăn","Reading long English texts is still a struggle for me."]],"struggle to do something · struggle with something"],
+["depend on","phrasal verb","/dɪˈpend ɒn/","ideas",[
+ ["to need somebody or something for support or help","phụ thuộc vào","People who can't read have to depend on others to fill in forms."],
+ ["to be affected by something","tuỳ thuộc vào","It depends on the type of book."]],"independent (adj) = not needing help from other people"],
+["take advantage of","phrase","/teɪk ədˈvɑːntɪdʒ əv/","ideas",[
+ ["to make use of something well","tận dụng","Students should take advantage of free online libraries."],
+ ["to treat somebody unfairly to get what you want","lợi dụng","Illiterate people are sometimes taken advantage of by dishonest sellers."]],"passive: be taken advantage of"],
+["role model","noun","/ˈrəʊl mɒdl/","ideas",[
+ ["a person that you admire and try to copy","tấm gương","Parents who read are good role models for their children."]],"a positive role model"],
+["bedtime","noun","/ˈbedtaɪm/","ideas",[
+ ["the time when somebody usually goes to bed","giờ đi ngủ","My mum read me a story at bedtime every night."]],"a bedtime story"],
+
+/* ---------- OPINIONS & REASONS ---------- */
+["I think …","phrase","/aɪ ˈθɪŋk/","opinion",[
+ ["used to give your opinion in a simple, natural way","Tôi nghĩ là…","I think children enjoy reading with their parents."]],"opinion · very natural in Speaking"],
+["In my view, …","phrase","/ɪn maɪ ˈvjuː/","opinion",[
+ ["used to introduce your personal opinion","Theo quan điểm của tôi,…","In my view, reading is essential for children."]],"opinion"],
+["In my opinion, …","phrase","/ɪn maɪ əˈpɪnjən/","opinion",[
+ ["used to introduce what you think about something","Theo ý kiến của tôi,…","In my opinion, schools should have bigger libraries."]],"⚠️ Don't say 'In my opinion, I think…' (it repeats the idea)"],
+["Personally, …","adv","/ˈpɜːsənəli/","opinion",[
+ ["used to show that you are giving your own opinion","Cá nhân tôi thì…","Personally, I prefer e-books because they are cheaper."]],"opinion"],
+["As far as I'm concerned, …","phrase","/əz ˌfɑːr əz aɪm kənˈsɜːnd/","opinion",[
+ ["used to give your personal opinion, especially a strong one","Theo như tôi thấy,…","As far as I'm concerned, reading is the best way to relax."]],"opinion · formal-ish"],
+["I'd say (that) …","phrase","/aɪd ˈseɪ/","opinion",[
+ ["used to give an opinion that you are fairly sure about","Tôi cho rằng…","I'd say that most teenagers read more online than on paper."]],"opinion · very natural"],
+["I believe (that) …","phrase","/aɪ bɪˈliːv/","opinion",[
+ ["used to say that you think something is true","Tôi tin rằng…","I believe that parents play the most important role."]],"opinion"],
+["because","conj","/bɪˈkɒz/","opinion",[
+ ["for the reason that","bởi vì","Children like reading at bedtime because it helps them relax."]],"reason · because + clause; because of + noun"],
+["because of","prep","/bɪˈkɒz əv/","opinion",[
+ ["as a result of something or somebody","vì, do (+ danh từ)","Many adults don't read because of their busy schedule."]],"reason"],
+["One reason is that …","phrase","/wʌn ˈriːzn ɪz ðət/","opinion",[
+ ["used to introduce the first of several reasons","Một lý do là…","One reason is that books are good for children's imagination."]],"reason · Another reason is that… / The main reason is that…"],
+["Another reason is that …","phrase","/əˈnʌðə(r) ˈriːzn ɪz ðət/","opinion",[
+ ["used to add a second reason","Một lý do khác là…","Another reason is that we all need to learn to read."]],"reason"],
+["The main reason is that …","phrase","/ðə ˈmeɪn ˈriːzn ɪz ðət/","opinion",[
+ ["used to introduce the most important reason","Lý do chính là…","The main reason is that adults are too busy."]],"reason"],
+["This is because …","phrase","/ðɪs ɪz bɪˈkɒz/","opinion",[
+ ["used to explain the reason for what you have just said","Điều này là vì…","Many children love comics. This is because the pictures make stories easy to follow."]],"reason"],
+["That's why …","phrase","/ðæts ˈwaɪ/","opinion",[
+ ["used to say that something is the reason for or result of something","Đó là lý do tại sao…","Reading improves your vocabulary. That's why I read every day."]],"reason / result"],
+["so","conj","/səʊ/","opinion",[
+ ["used to show the result of something","vì vậy, nên","Small children do a lot of activities, so they need to calm down at night."]],"result"],
+["since","conj","/sɪns/","opinion",[
+ ["because; as","vì, bởi vì (đầu câu)","Since books are expensive, many students use the library."],
+ ["from a time in the past until now","kể từ khi","Unemployment has risen since 2007."]],"reason / time"],
+["For example, …","phrase","/fər ɪɡˈzɑːmpl/","opinion",[
+ ["used to give an example of what you are saying","Ví dụ,…","For example, my brother reads comics every evening."]],"example · = For instance, …"],
+
+/* ---------- TREND VERBS & NOUNS ---------- */
+["increase","verb, noun","verb /ɪnˈkriːs/ · noun /ˈɪŋkriːs/","trend",[
+ ["(verb) to become greater in amount, number, value, etc.","tăng","Student numbers increased slightly between January and March.|Funding has increased every year since 1996."],
+ ["(noun) a rise in the amount, number or value of something","sự tăng","There was a slight increase in student numbers.|an increase of ten students"]],"an increase in + noun · an increase of + number · Stress: ˈincrease (n) – inˈcrease (v)"],
+["rise","verb, noun","/raɪz/ (rose /rəʊz/, risen /ˈrɪzn/)","trend",[
+ ["(verb) to increase in amount or number","tăng lên","Unemployment rose to 10 percent in 2010.|The number of e-books sold has risen dramatically."],
+ ["(noun) an increase in an amount, a number or a level","sự tăng","There was a dramatic rise in numbers over the next three months."],
+ ["(verb) (of the sun or moon) to appear above the horizon","mọc (mặt trời)","The sun rises in the east."]],"⚠️ rise (no object) ≠ raise (+ object: raise prices)"],
+["grow","verb","/ɡrəʊ/ (grew /ɡruː/, grown /ɡrəʊn/)","trend",[
+ ["to increase in size, number, strength or quality","tăng trưởng, tăng lên","The number of online readers grew steadily."],
+ ["(of plants) to develop; to make plants develop","mọc, trồng","My grandmother grows vegetables in her garden."]],"growth (n)"],
+["climb","verb","/klaɪm/","trend",[
+ ["to increase in value or amount, often slowly","tăng dần, leo lên","Since then, the figure has continued to climb."],
+ ["to go up something towards the top","leo, trèo","We climbed Fansipan last summer."]],"⚠️ silent 'b': /klaɪm/"],
+["go up","phrasal verb","/ˌɡəʊ ˈʌp/","trend",[
+ ["to rise or increase","tăng lên","The price of books went up last year."]],"more informal than 'increase'"],
+["soar","verb","/sɔː(r)/","trend",[
+ ["to rise very quickly to a high level","tăng vọt","Sales soared after the film came out."],
+ ["to fly very high in the air","bay vút lên","An eagle soared above the mountains."]],"soar to a record high"],
+["double","verb","/ˈdʌbl/","trend",[
+ ["to become, or make something, twice as much or as many","tăng gấp đôi","The number of books read by girls doubled between 2010 and 2011."]],"triple = become three times as much · halve = reduce by 50%"],
+["decrease","verb, noun","verb /dɪˈkriːs/ · noun /ˈdiːkriːs/","trend",[
+ ["(verb) to become smaller in size, number, etc.","giảm","Numbers decreased gradually from August to December."],
+ ["(noun) the process of reducing something; the amount reduced","sự giảm","There was a gradual decrease in numbers."]],"a decrease in + noun · Stress: ˈdecrease (n) – deˈcrease (v)"],
+["fall","verb, noun","/fɔːl/ (fell /fel/, fallen /ˈfɔːlən/)","trend",[
+ ["(verb) to decrease in amount, number or strength","giảm","From June to August, numbers fell to 120 students.|Illiteracy has fallen to 18 percent."],
+ ["(noun) a decrease in size, number, rate, etc.","sự giảm","There was a sharp fall in numbers after June."],
+ ["(verb) to drop down towards the ground","ngã, rơi","The book fell off the table."],
+ ["(noun, NAmE) the season between summer and winter","mùa thu (Anh–Mỹ)","School starts in the fall."]],"a fall in + N · fall by / to"],
+["decline","verb, noun","/dɪˈklaɪn/","trend",[
+ ["(verb / noun) to become smaller, fewer or weaker; a continuous decrease","suy giảm; sự suy giảm","From 1970 to 2002, the decline was more rapid.|Newspaper sales have declined steadily."],
+ ["(verb) to refuse politely","từ chối (lịch sự)","She declined the invitation to the party."]],"a decline in + N · in decline"],
+["drop","verb, noun","/drɒp/","trend",[
+ ["(verb / noun) to fall or become lower; a fall in amount","giảm; sự sụt giảm","Sales dropped sharply to 5,000 the next month.|There was a small drop in numbers."],
+ ["(verb) to let something fall","làm rơi","Be careful not to drop the laptop."],
+ ["(verb) to take somebody somewhere in a car and leave them there","cho xuống xe, đưa đến","My dad drops me off at school every morning."]],"drop to / by · a drop in + N"],
+["go down","phrasal verb","/ˌɡəʊ ˈdaʊn/","trend",[
+ ["to become lower in price, level, etc.","giảm xuống","The number of readers has gone down."]],"more informal than 'decrease'"],
+["plummet","verb","/ˈplʌmɪt/","trend",[
+ ["to fall suddenly and quickly from a high level","giảm mạnh, lao dốc","Sales plummeted after September."]],"very strong: for a very sudden, large fall"],
+["halve","verb","/hɑːv/","trend",[
+ ["to reduce something by a half","giảm một nửa","The number of illiterate adults has almost halved since 1970."],
+ ["to divide something into two equal parts","chia đôi","Halve the apple."]],"⚠️ silent 'l'"],
+["peak","verb, noun","/piːk/","trend",[
+ ["(verb) to reach the highest point or value","đạt đỉnh","In June, numbers peaked at 225 students."],
+ ["(noun) the point when something is at its highest level","đỉnh điểm","Enrolments reached a peak of 225 in June."],
+ ["(noun) the pointed top of a mountain","đỉnh núi","The peak of the mountain was covered in snow."]],"peak at + number · reach a peak of + number"],
+["reach","verb","/riːtʃ/","trend",[
+ ["to increase to a particular level, amount, etc.","đạt tới","The percentage reached 10 percent in 2010."],
+ ["to arrive at a place","đến nơi","We reached Hanoi at midnight."],
+ ["to stretch your hand to touch or take something","với tới","I can't reach the top shelf."]],"reach a peak / a high / a low"],
+["fluctuate","verb","/ˈflʌktʃueɪt/","trend",[
+ ["to change frequently in size, amount, quality, etc., especially from one extreme to another","dao động, lên xuống thất thường","Ebook sales fluctuated during the year."]],"fluctuation (n) /ˌflʌktʃuˈeɪʃn/ · a lot of fluctuation"],
+["remain stable","phrase","/rɪˈmeɪn ˈsteɪbl/","trend",[
+ ["to stay at the same level without changing","giữ ổn định","In 2006, figures remained stable for a year.|Profits remained stable at five million dollars."]],"= stay the same · remain constant"],
+["stable","adj, noun","/ˈsteɪbl/","trend",[
+ ["(adjective) firmly fixed; not likely to change","ổn định","The number of visitors was stable throughout the year."],
+ ["(noun) a building in which horses are kept","chuồng ngựa","The horses are in the stable."]],"stability (n)"],
+["level off","phrasal verb","/ˌlevl ˈɒf/","trend",[
+ ["to stop rising or falling and stay at a steady level","chững lại, đi ngang","After a sharp rise, sales levelled off at around 8,000."]],"= level out"],
+["recover","verb","/rɪˈkʌvə(r)/","trend",[
+ ["to return to a normal level after a fall","phục hồi","Sales fell in June but recovered in September."],
+ ["to get well again after an illness","hồi phục (sức khoẻ)","She recovered quickly after the operation."]],"recovery (n)"],
+["trend","noun","/trend/","trend",[
+ ["a general direction in which a situation is changing","xu hướng","There was a general upward trend in government funding."],
+ ["a new fashion","trào lưu, mốt","Reading on phones is a growing trend among teenagers."]],"an upward / a downward trend · a trend in + N"],
+["upward / downward","adj","/ˈʌpwəd/ · /ˈdaʊnwəd/","trend",[
+ ["moving or pointing towards a higher / lower position","đi lên / đi xuống","Overall, there has been a downward trend in world illiteracy.|There has been an upward trend in unemployment."]],"an upward trend · a downward trend"],
+["growth","noun","/ɡrəʊθ/","trend",[
+ ["an increase in the size, amount or degree of something","sự tăng trưởng","There has been rapid growth in e-book sales."],
+ ["the process of a person or plant developing","sự phát triển, lớn lên","Sleep is important for children's growth."]],"growth in + N"],
+
+/* ---------- DEGREE OF CHANGE ---------- */
+["dramatic / dramatically","adj / adv","/drəˈmætɪk/ · /drəˈmætɪkli/","degree",[
+ ["(of a change) sudden, very great and noticeable","đột ngột và rất lớn, mạnh","There was a dramatic rise in numbers.|Unemployment has risen dramatically since 2007."],
+ ["exciting and impressive; connected with the theatre","kịch tính; thuộc về kịch","The film has a dramatic ending."]],"-ic → -ically"],
+["sharp / sharply","adj / adv","/ʃɑːp/ · /ˈʃɑːpli/","degree",[
+ ["(of a change) sudden and rapid","đột ngột, mạnh","After that, there was a sharp fall in numbers.|Sales dropped sharply in October."],
+ ["having a fine edge or point that can cut","sắc, nhọn","Be careful – that knife is very sharp."],
+ ["quick to notice or understand things","sắc sảo, nhanh trí","She has a sharp mind."]],"a sharp rise / fall / increase / decrease"],
+["significant / significantly","adj / adv","/sɪɡˈnɪfɪkənt/ · /sɪɡˈnɪfɪkəntli/","degree",[
+ ["large or important enough to have an effect or be noticed","đáng kể","There was a significant increase in funding.|Girls read significantly more books than boys."],
+ ["having a special or important meaning","có ý nghĩa quan trọng","2008 was a significant year for the school."]],"⇄ insignificant"],
+["considerable / considerably","adj / adv","/kənˈsɪdərəbl/ · /kənˈsɪdərəbli/","degree",[
+ ["great in amount, size or importance","đáng kể, khá lớn","There was a considerable drop in sales.|Funding rose considerably after 2003."]],"-le → -ly"],
+["substantial / substantially","adj / adv","/səbˈstænʃl/ · /səbˈstænʃəli/","degree",[
+ ["large in amount, value or importance","lớn, đáng kể","There was a substantial rise in government spending."]],"formal"],
+["rapid / rapidly","adj / adv","/ˈræpɪd/ · /ˈræpɪdli/","degree",[
+ ["happening in a short period of time; fast","nhanh chóng","Spending on equipment rose rapidly.|From 1970 to 2002, the decline was more rapid."]],"⇄ slow / slowly"],
+["steady / steadily","adj / adv","/ˈstedi/ · /ˈstedəli/","degree",[
+ ["developing, growing, etc. gradually and in an even way","đều đặn, ổn định","There was a steady rise in the number of books read by boys.|The trend fell steadily from 1990 to 2010."],
+ ["firmly fixed; not moving or shaking","vững vàng","Hold the ladder steady."]],"-y → -ily"],
+["gradual / gradually","adj / adv","/ˈɡrædʒuəl/ · /ˈɡrædʒuəli/","degree",[
+ ["happening slowly over a long period; not sudden","từ từ, dần dần","There was a gradual decrease in numbers from August to December.|It then increased gradually until 1996."]],"-l → -lly · ⚠️ gradually (double l)"],
+["moderate / moderately","adj / adv","/ˈmɒdərət/ · /ˈmɒdərətli/","degree",[
+ ["neither very large nor very small","vừa phải, ở mức trung bình","There was a moderate increase in sales in May."]],"a moderate rise"],
+["slight / slightly","adj / adv","/slaɪt/ · /ˈslaɪtli/","degree",[
+ ["very small in degree","nhẹ, không đáng kể","There was a slight increase in student numbers.|Student numbers increased slightly between January and March."],
+ ["(of a person) small and thin","mảnh khảnh","She was a slight girl with long hair."]],"⚠️ slightly (NOT 'slighty')"],
+["marginal / marginally","adj / adv","/ˈmɑːdʒɪnl/ · /ˈmɑːdʒɪnəli/","degree",[
+ ["small and not important; very slight","rất nhỏ, không đáng kể","The figure fell marginally in 2006."]],"a marginal increase"],
+["steep","adj","/stiːp/","degree",[
+ ["(of a rise or fall) sudden and very big","mạnh, dốc (tăng/giảm)","There was a steep rise in unemployment after 2008."],
+ ["(of a slope) rising or falling quickly","dốc","The road up the mountain is very steep."],
+ ["(informal) too expensive","đắt cắt cổ","The prices in that bookshop are a bit steep."]],"steeply (adv)"],
+["sudden / suddenly","adj / adv","/ˈsʌdn/ · /ˈsʌdənli/","degree",[
+ ["happening quickly and unexpectedly","bất ngờ, đột ngột","There was a sudden drop in sales in October."]],"all of a sudden"],
+["slow / slowly","adj / adv","/sləʊ/ · /ˈsləʊli/","degree",[
+ ["not quick; taking a long time","chậm","Numbers rose slowly at the beginning of the year."]],"a slow rise"],
+["gentle / gently","adj / adv","/ˈdʒentl/ · /ˈdʒentli/","degree",[
+ ["(of a change) not sudden or extreme","nhẹ, thoai thoải","There was a gentle decrease from 1990 to the present."],
+ ["calm and kind","dịu dàng, hiền lành","She is very gentle with small children."]],"⚠️ gentle (adj), gently (adv): NOT 'gentley'"],
+
+/* ---------- GRAPH LANGUAGE ---------- */
+["graph","noun","/ɡræf/ , /ɡrɑːf/","graph",[
+ ["a planned drawing, using lines or curves, that shows how two or more sets of numbers are related","đồ thị","The graph shows the changes in student numbers.|a line graph"]],"a line graph · plot a graph"],
+["chart","noun, verb","/tʃɑːt/","graph",[
+ ["(noun) a page or sheet with information in the form of diagrams, lists of figures, etc.","biểu đồ","According to the chart, funding rose every year.|a bar chart / a pie chart"],
+ ["(noun) the charts: a weekly list of the most popular songs","bảng xếp hạng (âm nhạc)","Her new song is number one in the charts."],
+ ["(verb) to record or follow the progress or development of something","theo dõi, ghi lại","The study charts the changes in reading habits."]],"a bar chart · a pie chart · a flow chart"],
+["figure","noun","/ˈfɪɡə(r)/","graph",[
+ ["a number representing a particular amount, especially one given in official information","số liệu","Although the figure for graduates is lower, it has also increased.|The figures remained stable for a year."],
+ ["a person of the type mentioned, especially an important one","nhân vật","Ho Chi Minh is an important historical figure."],
+ ["the shape of the human body","vóc dáng","She has a slim figure."]],"the figure for + N · sales figures"],
+["data","noun","/ˈdeɪtə/","graph",[
+ ["facts or information, especially when examined and used to find out things","dữ liệu","The data shows that girls read more than boys."]],"data is / data are · uncountable in everyday English"],
+["percentage","noun","/pəˈsentɪdʒ/","graph",[
+ ["the number, amount or rate of something, expressed as if it is part of a total of 100","tỷ lệ phần trăm","The percentage of illiterate people has fallen."]],"the percentage of + N · percent: 18 percent"],
+["proportion","noun","/prəˈpɔːʃn/","graph",[
+ ["a part or share of a whole","tỷ lệ, phần","A large proportion of students read online."]],"the proportion of + N"],
+["number / amount","noun","/ˈnʌmbə(r)/ · /əˈmaʊnt/","graph",[
+ ["number: used with countable nouns; amount: used with uncountable nouns","số lượng (đếm được) / lượng (không đếm được)","the number of students · the number of books|the amount of money received by schools"]],"⚠️ the number of students (NOT the amount of students)"],
+["period","noun","/ˈpɪəriəd/","graph",[
+ ["a particular length of time","khoảng thời gian, giai đoạn","The graph shows changes over a one-year period."],
+ ["a lesson in school","tiết học","We have English in the second period."]],"over a ten-year period"],
+["overview","noun","/ˈəʊvəvjuː/","graph",[
+ ["a general description of something that gives the main ideas without details","phần tổng quan","It is important to include an overview of the graph."]],"Writing Task 1: the overview = the 2–3 main trends"],
+["overall","adv, adj","/ˌəʊvərˈɔːl/","graph",[
+ ["generally; when everything is considered","nhìn chung, tổng thể","Overall, sales fell in 2009.|Overall, there has been a downward trend."]],"use it to start your overview"],
+["illustrate","verb","/ˈɪləstreɪt/","graph",[
+ ["to show something; to make the meaning of something clearer by using examples, pictures, etc.","minh hoạ, thể hiện","The line graph illustrates how many books were read."],
+ ["to draw pictures for a book","vẽ tranh minh hoạ","The book was illustrated by a young artist."]],"= show, depict"],
+["enrolment","noun","/ɪnˈrəʊlmənt/","graph",[
+ ["the act of officially joining a course or school; the number of people who do this","sự ghi danh; số học viên đăng ký","In June, enrolments reached a peak."]],"BrE: enrolment · NAmE: enrollment · enrol (v)"],
+["funding","noun","/ˈfʌndɪŋ/","graph",[
+ ["money for a particular purpose, especially from a government","kinh phí, nguồn tài trợ","Government funding for schools rose from 3.6 to 9.7 billion dollars."]],"government funding · fund (v)"],
+["unemployment","noun","/ˌʌnɪmˈplɔɪmənt/","graph",[
+ ["the fact of a number of people not having a job; the number of people without a job","sự thất nghiệp; tỷ lệ thất nghiệp","The graph gives information about unemployment among graduates."]],"the unemployment rate · unemployed (adj)"],
+["graduate","noun, verb","noun /ˈɡrædʒuət/ · verb /ˈɡrædʒueɪt/","graph",[
+ ["(noun) a person who has a university or college degree","người tốt nghiệp đại học/cao đẳng","Fewer graduates than school leavers were unemployed."],
+ ["(verb) to get a degree or finish school","tốt nghiệp","She graduated from university in 2025."]],"Same stress, different ending: -ət (n) / -eɪt (v)"],
+["school leaver","noun","/ˈskuːl liːvə(r)/","graph",[
+ ["a person who has just left school","người vừa học xong phổ thông","More high-school leavers have always been unemployed than graduates."]],"BrE"],
+["respectively","adv","/rɪˈspektɪvli/","graph",[
+ ["in the same order as the things you have just mentioned","lần lượt, tương ứng","These percentages rose to 3 and 5.5 respectively."]],"very useful for writing concisely"],
+["approximately","adv","/əˈprɒksɪmətli/","graph",[
+ ["used to show that a number is not exact","xấp xỉ, khoảng","Approximately 90 students enrolled in December."]],"= roughly, around, about"],
+["just over / just under","phrase","/dʒʌst ˈəʊvə(r)/ · /dʒʌst ˈʌndə(r)/","graph",[
+ ["slightly more / slightly less than a number","hơn … một chút / dưới … một chút","It ends at just over 70% in 2010.|Just under 20 percent of people cannot read."]],"just over 70% ≈ 71–72%"],
+["stand at","phrasal verb","/ˈstænd ət/","graph",[
+ ["to be at a particular level","ở mức","The figure now stands at 140."]],"useful for current figures"],
+["account for","phrasal verb","/əˈkaʊnt fə(r)/","graph",[
+ ["to be a particular amount or part of something","chiếm (bao nhiêu phần)","Girls accounted for 60 percent of all library books read."],
+ ["to explain the reason for something","giải thích","How do you account for the fall in sales?"]],"account for + %"],
+["axis","noun","/ˈæksɪs/","graph",[
+ ["a fixed line against which the positions of points are measured, especially on a graph","trục (đồ thị)","The vertical axis shows the number of books."]],"plural: axes /ˈæksiːz/"],
+
+/* ---------- COMPARING & LINKING ---------- */
+["whereas","conj","/ˌweərˈæz/","link",[
+ ["used to compare or contrast two facts","trong khi đó (so sánh đối lập)","Girls' reading has risen dramatically, whereas boys' reading has fallen."]],"= while"],
+["while","conj","/waɪl/","link",[
+ ["used to contrast two things","trong khi (đối lập)","While boys read 80 books, girls read 140."],
+ ["during the time that something is happening","trong lúc","I read while I'm on the bus."]],"contrast / time"],
+["in contrast","phrase","/ɪn ˈkɒntrɑːst/","link",[
+ ["used to show a clear difference between two things","ngược lại","In contrast, the figure for girls rose sharply."]],"In contrast to / with + N"],
+["however","adv","/haʊˈevə(r)/","link",[
+ ["used to introduce a statement that contrasts with something that has just been said","tuy nhiên","Numbers rose until 2011. However, they then fell to 80."]],"at the start of a sentence + comma"],
+["compared with","phrase","/kəmˈpeəd wɪð/","link",[
+ ["used when considering the size, quality, etc. of something in relation to something else","so với","Compared with boys, girls read far more books in 2012."]],"in comparison with"],
+["twice as many as","phrase","/ˈtwaɪs əz ˈmeni əz/","link",[
+ ["used to say that one number is double another","nhiều gấp đôi","In 2009, boys read twice as many books as girls."]],"three times as many as · twice as much (uncountable)"],
+["similar","adj","/ˈsɪmələ(r)/","link",[
+ ["like somebody or something but not exactly the same","tương tự","These trends have followed a similar pattern since 2000."]],"a similar pattern / trend · similar to"],
+["the same as","phrase","/ðə ˈseɪm əz/","link",[
+ ["exactly like another thing","giống như, bằng","In 2011, the figure for girls was the same as the figure for boys."]],"reach the same level"],
+["followed by","phrase","/ˈfɒləʊd baɪ/","link",[
+ ["coming after something in time or order","tiếp theo là","There was a slight increase, followed by a sharp rise."],
+ ["(be followed by) used in passive sentences to show sequence","được tiếp nối bởi","This was followed by a dramatic rise in numbers."]],"very useful for linking two trends"],
+["after that / then","adv","/ˈɑːftə(r) ðæt/ · /ðen/","link",[
+ ["used to show what happened next","sau đó","After that, there was a sharp fall in numbers.|It then rose to 9.7 billion."]],"sequence"],
+["finally","adv","/ˈfaɪnəli/","link",[
+ ["used to introduce the last of a list of things","cuối cùng","Finally, there was a gradual decrease from August to December."]],"sequence"],
+["Although …","conj","/ɔːlˈðəʊ/","link",[
+ ["despite the fact that","mặc dù","Although the figure for graduates is lower, it has also increased."]],"Although + clause (don't use 'but' as well)"]
+];
+const VOCAB=RAW.map(a=>({w:a[0],p:a[1],i:a[2],c:a[3],s:a[4],n:a[5]||''}));
+
+/* ==================== UTILITIES ==================== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('ielts45rd_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ielts45rd_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const norm=s=>String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,!?;:"]/g,'').replace(/\s+/g,' ').trim();
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ICON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+function fillIcons(root=document){$$('button.say',root).forEach(b=>{if(!b.innerHTML.trim()) b.innerHTML=ICON})}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2600)}
+function confetti(){const em=['🎉','⭐','✨','🌟','🎊'];for(let i=0;i<22;i++){const s=document.createElement('span');s.className='confetti';s.textContent=em[i%em.length];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2400)}}
+
+/* ==================== SETTINGS ==================== */
+const S={rate:store.get('rate',0.9),accent:store.get('accent','en-GB'),vi:store.get('vi',true),teacher:store.get('teacher',false)};
+$('#rate').value=S.rate;$('#accent').value=S.accent;$('#showVi').checked=S.vi;$('#teacherMode').checked=S.teacher;
+document.body.classList.toggle('novi',!S.vi);document.body.classList.toggle('teacher',S.teacher);
+$('#rate').oninput=e=>{S.rate=+e.target.value;store.set('rate',S.rate)};
+$('#accent').onchange=e=>{S.accent=e.target.value;store.set('accent',S.accent);speak(S.accent==='en-GB'?'British English':'American English')};
+$('#showVi').onchange=e=>{S.vi=e.target.checked;store.set('vi',S.vi);document.body.classList.toggle('novi',!S.vi)};
+$('#teacherMode').onchange=e=>{S.teacher=e.target.checked;store.set('teacher',S.teacher);document.body.classList.toggle('teacher',S.teacher)};
+
+/* ==================== SPEECH ==================== */
+let VOICES=[];
+function loadVoices(){if('speechSynthesis' in window) VOICES=speechSynthesis.getVoices()}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function bestVoice(){
+  const lang=S.accent.toLowerCase();
+  const list=VOICES.filter(v=>(v.lang||'').replace('_','-').toLowerCase().startsWith(lang));
+  const pref=['Google','Natural','Sonia','Libby','Ryan','Daniel','Serena','Jenny','Aria','Samantha','Microsoft'];
+  for(const p of pref){const f=list.find(v=>v.name.includes(p));if(f) return f}
+  return list[0]||VOICES.find(v=>(v.lang||'').startsWith('en'))||null;
+}
+let playingBtn=null;
+function speak(text,rate,btn){
+  if(!('speechSynthesis' in window)){toast('This browser cannot read text aloud. Please use Chrome or Edge.');return}
+  speechSynthesis.cancel();
+  const clean=String(text).replace(/[…_]+/g,' ').replace(/[ˈˌ]/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim();
+  const u=new SpeechSynthesisUtterance(clean);
+  const v=bestVoice(); if(v) u.voice=v;
+  u.lang=S.accent; u.rate=rate||S.rate;
+  if(playingBtn) playingBtn.classList.remove('playing');
+  if(btn){btn.classList.add('playing');playingBtn=btn;u.onend=u.onerror=()=>btn.classList.remove('playing')}
+  speechSynthesis.speak(u);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-say]');
+  if(b){speak(b.dataset.say,b.dataset.slow?0.55:null,b.matches('button.say')?b:null);return}
+  const bi=e.target.closest('[data-say-id]');
+  if(bi){speak($('#'+bi.dataset.sayId).innerText,null,bi);return}
+  const t=e.target.closest('.tts');
+  if(t && !e.target.closest('input,select,textarea,.opt,.counter')) speak(t.dataset.text||t.innerText);
+});
+
+/* ==================== NAVIGATION ==================== */
+function go(p){
+  if(!$('#p-'+p)) p='home';
+  $$('.page').forEach(x=>x.classList.toggle('active',x.id==='p-'+p));
+  $$('.tab').forEach(x=>x.classList.toggle('active',x.dataset.p===p));
+  try{history.replaceState(null,'','#'+p)}catch(e){}
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(p==='game' && !G.started) newGame();
+}
+$$('.tab').forEach(b=>b.onclick=()=>go(b.dataset.p));
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+
+/* ==================== SCORE ==================== */
+const scores=store.get('scores',{});
+function updateScore(){$('#score').textContent=Object.values(scores).reduce((a,b)=>a+b,0)}
+updateScore();
+
+/* ==================== EXERCISE ENGINE ==================== */
+function buildSelects(root=document){
+  $$('select.gap[data-opts]',root).forEach(s=>{
+    s.innerHTML='<option value="">—</option>'+s.dataset.opts.split(',').map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('');
+  });
+}
+function buildSyllables(root=document){
+  $$('.sw',root).forEach(w=>{
+    w.innerHTML=`<button class="say sm" data-say="${esc(w.dataset.w)}"></button>`+w.dataset.s.split(',').map(s=>`<button class="syl">${s}</button>`).join('');
+  });
+}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('.syl');
+  if(s){const w=s.closest('.sw');$$('.syl',w).forEach(x=>x.classList.remove('sel','ok','bad'));s.classList.add('sel')}
+  const o=e.target.closest('.mcq .opt');
+  if(o && !o.closest('#gmodes') && !o.closest('#gbox')){const m=o.closest('.mcq');$$('.opt',m).forEach(x=>x.classList.remove('sel','ok','bad'));o.classList.add('sel')}
+});
+function checkEx(ex,silent){
+  let ok=0,tot=0;
+  $$('.gap',ex).forEach(g=>{
+    tot++;const ans=g.dataset.a.split('|').map(norm);const good=ans.includes(norm(g.value));
+    g.classList.toggle('ok',good);g.classList.toggle('bad',!good);if(good) ok++;
+  });
+  $$('.mcq',ex).forEach(m=>{
+    tot++;const opts=$$('.opt',m);const p=$('.opt.sel',m);opts.forEach(x=>x.classList.remove('ok','bad'));
+    if(p){if(opts.indexOf(p)===+m.dataset.a){p.classList.add('ok');ok++}else p.classList.add('bad')}
+  });
+  $$('.sw',ex).forEach(w=>{
+    tot++;const syl=$$('.syl',w);const p=$('.syl.sel',w);syl.forEach(x=>x.classList.remove('ok','bad'));
+    if(p){if(syl.indexOf(p)===+w.dataset.k){p.classList.add('ok');ok++}else p.classList.add('bad')}
+  });
+  $$('.chip[data-c]',ex).forEach(c=>{
+    tot++;const col=c.closest('.col');const good=!!col && col.dataset.col===c.dataset.c;
+    c.classList.toggle('ok',good);c.classList.toggle('bad',!!col&&!good);if(good) ok++;
+  });
+  const r=$('.result',ex);
+  r.textContent=`${ok}/${tot} correct`+(ok===tot?' · Excellent! 🎉':ok>=tot*0.7?' · Good job! 👍':' · Try again! 💪');
+  r.classList.toggle('full',ok===tot);
+  if(!silent){
+    scores[ex.id]=Math.max(scores[ex.id]||0,ok);store.set('scores',scores);updateScore();
+    if(ok===tot) confetti();
+  }
+}
+function showAns(ex){
+  $$('.gap',ex).forEach(g=>{g.value=g.dataset.a.split('|')[0]});
+  $$('.mcq',ex).forEach(m=>{const o=$$('.opt',m);o.forEach(x=>x.classList.remove('sel'));o[+m.dataset.a].classList.add('sel')});
+  $$('.sw',ex).forEach(w=>{const s=$$('.syl',w);s.forEach(x=>x.classList.remove('sel'));s[+w.dataset.k].classList.add('sel')});
+  $$('.chip[data-c]',ex).forEach(c=>{$(`.col[data-col="${c.dataset.c}"]`,ex).appendChild(c);c.classList.remove('picked')});
+  checkEx(ex,true);
+}
+function resetEx(ex){
+  $$('.gap',ex).forEach(g=>{g.value='';g.classList.remove('ok','bad')});
+  $$('.opt,.syl',ex).forEach(x=>x.classList.remove('sel','ok','bad'));
+  const pool=$('.pool',ex);
+  if(pool) shuffle($$('.chip[data-c]',ex)).forEach(c=>{c.classList.remove('ok','bad','picked');pool.appendChild(c)});
+  $('.result',ex).textContent='';
+}
+function initExercises(){
+  $$('.ex').forEach(ex=>{
+    const bar=document.createElement('div');bar.className='ex-actions';
+    bar.innerHTML='<button class="btn primary" data-act="check">✔ Check</button><button class="btn" data-act="show">👁 Show answers</button><button class="btn" data-act="reset">↺ Try again</button><span class="result"></span>';
+    ex.appendChild(bar);
+    bar.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(!a) return;
+      if(a.dataset.act==='check') checkEx(ex); else if(a.dataset.act==='show') showAns(ex); else resetEx(ex)});
+    $$('input.gap',ex).forEach(g=>{if(!g.getAttribute('size')) g.size=Math.max(8,Math.min(22,g.dataset.a.split('|')[0].length+3))});
+  });
+}
+
+/* ==================== CHARTS ==================== */
+function fmt(v){return Math.abs(v-Math.round(v))<1e-9?String(Math.round(v)):v.toFixed(1)}
+function chart(id,o){
+  const el=document.getElementById(id);if(!el) return;
+  const W=680,H=o.h||360,L=62,R=26,T=o.legend?66:42,B=o.B||(o.rot?74:50);
+  const n=o.labels.length,pw=W-L-R,ph=H-T-B;
+  const X=o.type==='bar'?(i=>L+pw*(i+.5)/n):(i=>L+(n===1?pw/2:pw*i/(n-1)));
+  const Y=v=>T+ph*(1-(v-o.min)/(o.max-o.min));
+  let s=`<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="${esc(o.title)}">`;
+  s+=`<text x="${W/2}" y="24" text-anchor="middle" class="c-title">${esc(o.title)}</text>`;
+  for(let v=o.min;v<=o.max+1e-6;v=+(v+o.step).toFixed(6)){
+    s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="c-grid"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end" class="c-ax">${fmt(v)}${o.suffix||''}</text>`;
+  }
+  s+=`<line x1="${L}" x2="${L}" y1="${T}" y2="${T+ph}" stroke="#bbb"/><line x1="${L}" x2="${W-R}" y1="${T+ph}" y2="${T+ph}" stroke="#bbb"/>`;
+  if(o.yTitle) s+=`<text transform="translate(15 ${T+ph/2}) rotate(-90)" text-anchor="middle" class="c-ax">${esc(o.yTitle)}</text>`;
+  o.labels.forEach((lb,i)=>{
+    s+=o.rot?`<text transform="translate(${X(i)+4} ${T+ph+14}) rotate(-${o.rot===true?45:o.rot})" text-anchor="end" class="c-lab">${esc(lb)}</text>`
+             :`<text x="${X(i)}" y="${T+ph+20}" text-anchor="middle" class="c-lab">${esc(lb)}</text>`;
+  });
+  if(o.xTitle) s+=`<text x="${L+pw/2}" y="${H-6}" text-anchor="middle" class="c-ax">${esc(o.xTitle)}</text>`;
+  if(o.type==='bar'){
+    const bw=pw/n*.62;
+    o.series[0].data.forEach((v,i)=>{
+      s+=`<rect x="${X(i)-bw/2}" y="${Y(v)}" width="${bw}" height="${T+ph-Y(v)}" rx="3" fill="${o.series[0].color}"><title>${esc(o.labels[i])}: ${v}</title></rect>`;
+      s+=`<text x="${X(i)}" y="${Y(v)-5}" text-anchor="middle" class="c-val">${fmt(v)}</text>`;
+    });
+  } else {
+    o.series.forEach(se=>{
+      const pts=se.data.map(([i,v])=>[X(i),Y(v),v,i]);
+      if(se.seg){
+        for(let k=0;k<pts.length-1;k++) s+=`<line x1="${pts[k][0]}" y1="${pts[k][1]}" x2="${pts[k+1][0]}" y2="${pts[k+1][1]}" stroke="${se.seg[k]}" stroke-width="3.5" stroke-linecap="round"/>`;
+      } else s+=`<polyline fill="none" stroke="${se.color}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(p=>p[0]+','+p[1]).join(' ')}"/>`;
+      pts.forEach(p=>{
+        if(se.dots!==false) s+=`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#fff" stroke="${se.color||'#444'}" stroke-width="2.5"><title>${o.labels[p[3]]}: ${fmt(p[2])}${o.suffix||''}</title></circle>`;
+        if(o.values) s+=`<text x="${p[0]}" y="${p[1]-10}" text-anchor="middle" class="c-val">${fmt(p[2])}</text>`;
+      });
+    });
+  }
+  if(o.legend){
+    let lx=W/2-o.series.length*70;
+    o.series.forEach(se=>{s+=`<rect x="${lx}" y="38" width="22" height="5" rx="2" fill="${se.color}"/><text x="${lx+28}" y="45" class="c-lab">${esc(se.name)}</text>`;lx+=150});
+  }
+  el.innerHTML=s+'</svg>';
+}
+const M=['J','F','M','A','M','J','J','A','S','O','N','D'];
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function drawCharts(){
+  chart('chLees',{title:'Student enrolment Lees College 2011',labels:M,min:0,max:250,step:50,yTitle:'numbers',xTitle:'month',values:true,
+    series:[{color:'#6d28d9',data:[[0,90],[2,100],[5,225],[7,120],[11,90]],seg:['#2563eb','#c026d3','#f59e0b','#16a34a']}]});
+  chart('chIllit',{title:'World illiteracy',labels:['1970','1980','1990','2000','2010','present'],min:0,max:40,step:5,suffix:'%',
+    series:[{color:'#c2337a',dots:false,data:[[0,37],[1,31.5],[2,25.5],[3,21.5],[4,19],[5,18]]}]});
+  chart('chFund',{type:'bar',title:'Australian government schools funding 1996 to 2007–08',rot:true,min:0,max:10,step:2,yTitle:'$ billions',
+    labels:['1996','1997-98','1998-99','1999-00','2000-01','2001-02','2002-03','2003-04','2004-05','2005-06','2006-07','2007-08'],
+    series:[{color:'#2f6db5',data:[3.6,3.9,4.1,4.8,5.3,5.8,6.0,6.7,7.4,8.5,9.3,9.7]}]});
+  chart('chUnemp',{title:'Unemployment rate for adults',legend:true,labels:['2000','2001','2002','2003','2004','2005','2006','2007','2008','2009','2010 present'],rot:true,min:0,max:12,step:2,yTitle:'percent unemployed',
+    series:[{name:'high-school leavers',color:'#b0399b',dots:false,data:[[0,3],[1,3.8],[2,5],[3,5.5],[4,5],[5,4.5],[6,4],[7,4],[8,5],[9,9.3],[10,10]]},
+            {name:'college graduates',color:'#2f6db5',dots:false,data:[[0,1.5],[1,2.2],[2,2.8],[3,3],[4,2.6],[5,2.2],[6,2.1],[7,2],[8,2.3],[9,4.4],[10,4]]}]});
+  chart('chLib',{title:'Starmouth School library',legend:true,labels:['2009','2010','2011','2012 (present)'],min:0,max:160,step:20,yTitle:'number of books read',values:true,
+    series:[{name:'boys',color:'#c2337a',data:[[0,50],[1,80],[2,100],[3,80]]},{name:'girls',color:'#2f6db5',data:[[0,25],[1,40],[2,100],[3,140]]}]});
+  chart('chEbook',{title:'2009 ebook unit sales',labels:M,min:70,max:130,step:10,xTitle:'month',
+    series:[{color:'#b0399b',data:[[0,95],[1,104],[2,125],[3,108],[4,98],[5,90],[6,95],[7,101],[8,115],[9,101],[10,97],[11,83]]}]});
+  chart('chHP',{title:'Book sales in 2009 (a popular fantasy series)',labels:['June','July','Aug','Sep','Oct'],min:0,max:10,step:1,yTitle:'thousands of books sold',xTitle:'month',
+    series:[{color:'#2f6db5',data:[[0,2],[1,8],[2,7],[3,5],[4,4]]}]});
+}
+
+/* ==================== SPEAKING ==================== */
+/* Ex 1: class survey */
+const STMTS=[["I have to get information from books to help me write my assignments.","Books for assignments"],["I only read things on the Internet.","Only the Internet"],["I read journals to help me with my science projects.","Journals for science"],["I only read things that I find interesting.","Only interesting things"],["I prefer magazines to books.","Magazines > books"],["I don't have time to read.","No time to read"]];
+let survey=store.get('survey',[0,0,0,0,0,0]);
+function renderSurvey(){
+  $('#survey').innerHTML=STMTS.map(([t],i)=>`<div class="stmt"><p class="tts">${esc(t)}</p><div class="counter" data-i="${i}"><button data-d="-1">−</button><b>${survey[i]}</b><button data-d="1">+</button><span class="small muted">student(s)</span></div></div>`).join('');
+  drawSurvey();
+}
+function drawSurvey(){
+  const mx=Math.max(6,...survey);
+  chart('chSurvey',{type:'bar',title:'Our class: reading habits',labels:STMTS.map(x=>x[1]),rot:30,B:110,min:0,max:mx,step:mx>12?2:1,yTitle:'number of students',
+    series:[{color:'#c2337a',data:survey}]});
+}
+$('#survey').addEventListener('click',e=>{
+  const b=e.target.closest('.counter button');if(!b) return;
+  const i=+b.parentNode.dataset.i;survey[i]=Math.max(0,survey[i]+ +b.dataset.d);store.set('survey',survey);
+  $('b',b.parentNode).textContent=survey[i];drawSurvey();
+});
+$('#surveyReset').onclick=()=>{survey=[0,0,0,0,0,0];store.set('survey',survey);renderSurvey()};
+
+/* Ex 5-6 sorter (answer key from the Teacher's Book + extras) */
+const SORT5=[["I think","op"],["In my view","op"],["🎧 Well, I'm not sure","op"],["🎧 I think it depends","op"],["🎧 I would say that","op"],["🎧 maybe","op"],["Personally","op"],
+             ["because","re"],["one reason is","re"],["another reason is","re"],["🎧 perhaps because","re"],["🎧 as","re"],["This is because","re"]];
+$('#pool5').innerHTML=shuffle(SORT5).map(([t,c])=>`<span class="chip" data-c="${c}">${t}</span>`).join('');
+let pickedChip=null;
+document.addEventListener('click',e=>{
+  const c=e.target.closest('.sorter .chip[data-c]');
+  if(c){e.stopPropagation();if(pickedChip) pickedChip.classList.remove('picked');pickedChip=c===pickedChip?null:c;if(pickedChip) pickedChip.classList.add('picked');speak(c.textContent.replace('🎧',''));return}
+  const col=e.target.closest('.sorter .col, .sorter .pool');
+  if(col && pickedChip){col.appendChild(pickedChip);pickedChip.classList.remove('picked','ok','bad');pickedChip=null}
+},true);
+
+/* Ex 7 Part 3 questions */
+const P3=[
+ {q:"Why do some adults dislike reading?",syn:"dislike → hate, don't enjoy, don't find it enjoyable",
+  ideas:["busy schedule / too tired after work","other entertainment: TV, social media, short videos","forced to read boring books at school","never developed a reading habit","books can be expensive","reading is slow or difficult for them"],
+  s:"Well, I think it depends on the person, but there are a few common reasons. One reason is that many adults have a busy schedule, so by the evening they are too tired to concentrate on a book. Another reason is that they find other kinds of entertainment, like television or social media, more enjoyable. Perhaps it is also because some people were forced to read dull books at school, so they never developed a reading habit."},
+ {q:"What sort of problems do adults have if they can't read or write?",syn:"problems → difficulties · can't read or write → illiterate",
+  ideas:["struggle to find a well-paid job","can't understand medicine labels, road signs or forms","have to depend on other people","may be cheated or taken advantage of","can't help their children with homework","lose confidence and feel ashamed"],
+  s:"I would say that illiterate adults face a lot of difficulties in everyday life. One reason is that they struggle to find a well-paid job, as most jobs need basic literacy. Another reason is that they can't understand things like medicine labels, road signs or bank forms, so they have to depend on other people. That's why they can easily be taken advantage of."},
+ {q:"How can people be encouraged to read more?",syn:"encouraged → persuaded, motivated",
+  ideas:["parents read with children at bedtime","parents act as role models","schools run reading clubs and competitions","cheaper books, free e-books, more public libraries","book festivals and book fairs","recommend books that match people's interests"],
+  s:"In my view, the best way is to start early. Parents should read with their children at bedtime, because children copy what adults do. On top of that, schools could run reading clubs and competitions, and governments could make books cheaper or open more public libraries. For example, book festivals that give away free books can persuade a lot of young people to start reading."}
+];
+$('#p3qs').innerHTML=P3.map((x,i)=>`
+ <div class="card" style="box-shadow:none;background:#fffafc">
+  <h4 style="margin-top:0"><button class="say" data-say="${esc(x.q)}"></button> ${i+1}. ${x.q}</h4>
+  <div class="small"><b>🔁 Use your own words:</b> ${esc(x.syn)}</div>
+  <div class="small muted" style="margin-top:6px">💡 Idea bank (click to listen):</div>
+  <div class="chips">${x.ideas.map(d=>`<span class="chip tts">${d}</span>`).join('')}</div>
+  <div class="notes-grid">
+   <div><label>🟣 Opinion</label><input class="txt" placeholder="In my view, …"></div>
+   <div><label>🔵 Reason(s)</label><input class="txt" placeholder="One reason is that … Another reason is …"></div>
+   <div><label>🟢 Example</label><input class="txt" placeholder="For example, …"></div>
+  </div>
+  <details class="reveal"><summary>Sample answer</summary><div><p><button class="say" data-say="${esc(x.s)}"></button> ${x.s}</p></div></details>
+ </div>`).join('');
+
+/* Ex 8 random picker */
+const ALLQ=["How important is it for children to read books?","When do children usually read books?",...P3.map(x=>x.q),"Do you think people read less today than in the past? Why?","Should schools give students more time to read for pleasure?"];
+$('#names').value=store.get('names','');
+$('#names').oninput=e=>store.set('names',e.target.value);
+$('#pickBtn').onclick=()=>{
+  const names=$('#names').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const q=ALLQ[Math.floor(Math.random()*ALLQ.length)];
+  const n=names.length?names[Math.floor(Math.random()*names.length)]:'Student';
+  $('#pickOut').innerHTML=`<b style="color:var(--acc)">${esc(n)}</b>, ${esc(q)} <button class="say" data-say="${esc(q)}"></button>`;
+  fillIcons($('#pickOut'));speak(q);
+};
+
+/* Part 2 timer */
+(function(){
+  const box=$('#timer1');let left=0,iv=null;const clock=$('#t1clock'),lbl=$('#t1lbl');
+  const show=()=>{clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};
+  function beep(){try{const a=new (window.AudioContext||window.webkitAudioContext)();[0,.25,.5].forEach(t=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=880;o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.2,a.currentTime+t);o.start(a.currentTime+t);o.stop(a.currentTime+t+.15)})}catch(e){}}
+  $$('button',box).forEach(b=>b.onclick=()=>{
+    clearInterval(iv);box.classList.remove('done');left=+b.dataset.t;
+    if(!left){lbl.textContent='Stopped';return}
+    lbl.textContent=b.dataset.l;show();
+    iv=setInterval(()=>{left--;show();if(left<=0){clearInterval(iv);box.classList.add('done');lbl.textContent="⏰ Time's up!";beep()}},1000);
+  });
+})();
+
+/* true/false statement buttons */
+document.addEventListener('click',e=>{const b=e.target.closest('.stmt .yn button');if(!b) return;$$('button',b.parentNode).forEach(x=>x.classList.remove('on'));b.classList.add('on')});
+
+/* ==================== PRONUNCIATION ==================== */
+const PR2=[["They like to read with their parents, <i>particularly</i> at bedtime.","particularly","par-TIC-u-lar-ly"],["It helps them <i>relax</i>.","relax","re-LAX"],["Small children do a lot of <i>activities</i> during the day.","activities","ac-TIV-i-ties"],["Books are good for children's <i>imagination</i>.","imagination","i-mag-i-NA-tion"],["It's part of our <i>education</i>.","education","ed-u-CA-tion"],["No one wants to be <i>illiterate</i> when they grow up.","illiterate","il-LIT-er-ate"]];
+$('#pr2').innerHTML=PR2.map(([t,w,st])=>`<li><span class="tts">${t}</span> <button class="say sm" data-say="${w}" title="Listen to the word"></button><span class="stress-ans">${st}</span></li>`).join('');
+$('#stressToggle').onclick=()=>{const on=$('#pr2box').classList.toggle('show-stress');$('#stressToggle').textContent=on?'🙈 Hide the stress':'👁 Show the stress'};
+const PR3=[["ˈparents","parents"],["ˈsecondary","secondary"],["disˈcussing","discussing"],["ˈchatting","chatting"],["imˈportant","important"],["enˈjoyed","enjoyed"],["aˈssignment","assignment"],["comˈputers","computers"],["aˈttractive","attractive"],["preˈfer","prefer"]];
+$('#pr3').innerHTML=PR3.map(([m,w])=>`<span class="chip" data-say="${w}">🔊 ${m}</span>`).join('');
+$('#pr3all').onclick=()=>speak(PR3.map(x=>x[1]).join('. '),0.8);
+const PR4=["I really enjoyed my secondary-school education.","It's important to read the newspaper every day.","Chatting online is more interesting than discussing something face to face.","I prefer reading magazines to books.","My parents bought me my first computer."];
+$('#pr4').innerHTML=PR4.map(t=>`<div class="stmt"><p class="tts">${t}</p><div class="yn"><button class="y">✔ True</button><button class="n">✘ False</button></div></div>`).join('');
+
+/* recorder */
+(function(){
+  let rec=null,chunks=[],url=null;const box=$('#rec'),rb=$('#recBtn'),pb=$('#playBtn'),msg=$('#recMsg');
+  rb.onclick=async()=>{
+    if(rec && rec.state==='recording'){rec.stop();return}
+    try{
+      const st=await navigator.mediaDevices.getUserMedia({audio:true});
+      rec=new MediaRecorder(st);chunks=[];
+      rec.ondataavailable=e=>chunks.push(e.data);
+      rec.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(url) URL.revokeObjectURL(url);url=URL.createObjectURL(new Blob(chunks));pb.disabled=false;box.classList.remove('on');rb.textContent='🎙️ Record again';msg.textContent='Done! Click “Play back”.'};
+      rec.start();box.classList.add('on');rb.textContent='⏹ Stop';msg.textContent='Recording…';
+    }catch(e){msg.textContent='Cannot use the microphone. Please allow microphone access in your browser.'}
+  };
+  pb.onclick=()=>{if(url) new Audio(url).play()};
+})();
+
+/* ==================== WRITING ==================== */
+const WARM=["numbers of students","literacy rates","spending on education","unemployment"];
+$('#warmW').innerHTML=WARM.map(t=>`<div class="stmt"><p class="tts">${t}</p><div class="yn yn3"><button>↗ rising</button><button>↘ falling</button><button>→ stable</button></div></div>`).join('');
+$('#months').innerHTML=M.map((m,i)=>`<span class="chip" data-say="${MONTHS[i]}">${m}</span>`).join('');
+const essay=$('#essay');essay.value=store.get('essay','');
+function wc(){const n=(essay.value.trim().match(/\S+/g)||[]).length;$('#wc').textContent=n;$('#wc').classList.toggle('good',n>=150)}
+essay.oninput=()=>{wc();store.set('essay',essay.value)};wc();
+
+/* Grammar: cover the graph */
+$('#coverBtn').onclick=()=>{const on=$('#chHP').classList.toggle('covered');$('#coverBtn').textContent=on?'👀 Show the graph':'🙈 Cover the graph';$('#coverTip').style.display=on?'block':'none'};
+
+/* ==================== VOCABULARY UI ==================== */
+let curCat='all',filtered=VOCAB;
+function stem(v){let k=v.w.toLowerCase().split(/[\s\/(,…]+/)[0].replace(/[^a-z-]/g,'');if(k.length>4 && k.endsWith('e')) k=k.slice(0,-1);return k}
+function hl(x,v){const k=stem(v);if(k.length<3) return esc(x);return esc(x).replace(new RegExp('\\b('+k.replace(/-/g,'\\-')+'\\w*)','gi'),'<b>$1</b>')}
+function sayWord(w){return w.replace(/\(.*?\)/g,'').replace(/…/g,'').replace(/\s*\/\s*/g,', ').trim()}
+function cardHTML(v){
+  const c=CATS[v.c][1];
+  return `<article class="vcard" style="--c:${c}">
+   <div class="vtop"><div><div class="vw">${esc(v.w)}</div>
+    <div class="vmeta"><span class="pos">${esc(v.p)}</span><span class="ipa">${esc(v.i)}</span></div></div>
+    <div class="vbtns"><button class="say" data-say="${esc(sayWord(v.w))}" title="Listen"></button><button class="say" data-say="${esc(sayWord(v.w))}" data-slow="1" title="Listen slowly">🐢</button></div></div>
+   <ol class="senses">${v.s.map(s=>`<li><div class="en">${esc(s[0])}</div><div class="vi">🇻🇳 ${esc(s[1])}</div>${s[2]?`<ul class="exl">${s[2].split('|').map(x=>`<li><button class="say sm" data-say="${esc(x)}"></button><span>${hl(x,v)}</span></li>`).join('')}</ul>`:''}</li>`).join('')}</ol>
+   ${v.n?`<div class="note">💬 ${esc(v.n)}</div>`:''}
+   <div class="cat-tag" style="margin-top:6px">${CATS[v.c][0]}</div>
+  </article>`;
+}
+function renderCats(){
+  $('#catbar').innerHTML=`<span class="chip ${curCat==='all'?'picked':''}" data-cat="all">All (${VOCAB.length})</span>`+
+   Object.entries(CATS).map(([k,[n,c]])=>`<span class="chip ${curCat===k?'picked':''}" data-cat="${k}" style="--c:${c}">${n} (${VOCAB.filter(v=>v.c===k).length})</span>`).join('');
+}
+function renderVocab(){
+  const q=norm($('#vsearch').value);
+  filtered=VOCAB.filter(v=>(curCat==='all'||v.c===curCat)&&(!q||norm(v.w+' '+v.s.map(s=>s[0]+' '+s[1]).join(' ')).includes(q)));
+  $('#vgrid').innerHTML=filtered.map(cardHTML).join('')||'<p class="muted">No words found.</p>';
+  $('#vcount').textContent=filtered.length+' items';
+  fillIcons($('#vgrid'));
+}
+$('#catbar').addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(!c) return;curCat=c.dataset.cat;renderCats();renderVocab()});
+$('#vsearch').oninput=renderVocab;
+
+/* flashcards */
+let fcList=[],fcI=0;
+function fcShow(){
+  const v=fcList[fcI];$('#fcCard').classList.remove('flip');
+  $('#fcFront').innerHTML=`<div class="cat-tag" style="--c:${CATS[v.c][1]}">${CATS[v.c][0]}</div><div class="vw" style="margin:10px 0">${esc(v.w)}</div><div class="ipa">${esc(v.i)}</div><div class="pos" style="margin:8px 0">${esc(v.p)}</div><button class="say" data-say="${esc(sayWord(v.w))}"></button><p class="small muted">Click the card to turn it over</p>`;
+  $('#fcBack').innerHTML=`<div class="vw" style="font-size:26px">${esc(v.w)}</div><p class="en" style="font-size:18px;font-weight:600;margin:10px 0">${esc(v.s[0][0])}</p><p class="vi" style="font-size:18px">${esc(v.s.map(s=>s[1]).join(' · '))}</p>${v.s[0][2]?`<p class="small"><i>${esc(v.s[0][2].split('|')[0])}</i></p>`:''}`;
+  $('#fcPos').textContent=(fcI+1)+' / '+fcList.length;fillIcons($('#fcModal'));speak(sayWord(v.w));
+}
+$('#fcOpen').onclick=()=>{fcList=filtered.length?filtered:VOCAB;fcI=0;$('#fcModal').classList.add('open');fcShow()};
+$('#fcCard').onclick=e=>{if(e.target.closest('button')) return;$('#fcCard').classList.toggle('flip')};
+$('#fcNext').onclick=()=>{fcI=(fcI+1)%fcList.length;fcShow()};
+$('#fcPrev').onclick=()=>{fcI=(fcI-1+fcList.length)%fcList.length;fcShow()};
+$('#fcShuffle').onclick=()=>{fcList=shuffle(fcList);fcI=0;fcShow()};
+$('#fcClose').onclick=()=>$('#fcModal').classList.remove('open');
+$('#fcModal').onclick=e=>{if(e.target.id==='fcModal') $('#fcModal').classList.remove('open')};
+document.addEventListener('keydown',e=>{if(!$('#fcModal').classList.contains('open')) return;
+  if(e.key==='ArrowRight') $('#fcNext').click(); else if(e.key==='ArrowLeft') $('#fcPrev').click(); else if(e.key==='Escape') $('#fcClose').click(); else if(e.key===' '){e.preventDefault();$('#fcCard').classList.toggle('flip')}});
+
+/* ==================== GAME ==================== */
+const G={mode:'listen',qs:[],i:0,score:0,started:false};
+const GAMEPOOL=VOCAB.filter(v=>v.c!=='opinion');
+function gapExample(v){
+  const k=stem(v);if(k.length<3) return null;
+  for(const s of v.s){if(!s[2]) continue;for(const x of s[2].split('|')){const re=new RegExp('\\b'+k.replace(/-/g,'\\-')+'\\w*','i');if(re.test(x)) return x.replace(re,'_____')}}
+  return null;
+}
+function newGame(){
+  G.started=true;G.i=0;G.score=0;
+  let pool=GAMEPOOL;if(G.mode==='gap') pool=pool.filter(v=>gapExample(v));
+  G.qs=shuffle(pool).slice(0,10).map(v=>{
+    const same=shuffle(pool.filter(x=>x!==v && x.c===v.c));const other=shuffle(pool.filter(x=>x!==v && x.c!==v.c));
+    return {v,opts:shuffle([v,...[...same,...other].slice(0,3)]),ex:gapExample(v)};
+  });
+  renderQ();
+}
+function renderQ(){
+  $('#gprog').style.width=(G.i/G.qs.length*100)+'%';
+  if(G.i>=G.qs.length){
+    $('#gbox').innerHTML=`<div style="font-size:56px">${G.score>=8?'🏆':G.score>=5?'👏':'💪'}</div><div class="prompt">You scored ${G.score}/${G.qs.length}!</div><button class="btn primary big" id="again">▶ Play again</button>`;
+    $('#again').onclick=newGame; if(G.score===G.qs.length) confetti();
+    scores['game_'+G.mode]=Math.max(scores['game_'+G.mode]||0,G.score);store.set('scores',scores);updateScore();
+    return;
+  }
+  const q=G.qs[G.i];let prompt='';
+  if(G.mode==='listen') prompt=`<button class="say" style="width:64px;height:64px" data-say="${esc(sayWord(q.v.w))}"></button><div class="small muted" style="margin-top:6px">Click to listen again</div>`;
+  else if(G.mode==='meaning') prompt=`<div class="small muted">Which word means:</div>“${esc(q.v.s[0][0])}”<div class="vi small">${esc(q.v.s[0][1])}</div>`;
+  else prompt=`<div class="small muted">Choose the best word:</div><i>${esc(q.ex)}</i>`;
+  $('#gbox').innerHTML=`<div class="muted small">Question ${G.i+1} / ${G.qs.length} · ⭐ ${G.score}</div><div class="prompt">${prompt}</div>
+   <div class="opts">${q.opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o.w)}</button>`).join('')}</div><div id="gfb" style="min-height:40px;margin-top:12px"></div>`;
+  fillIcons($('#gbox'));
+  if(G.mode==='listen') setTimeout(()=>speak(sayWord(q.v.w)),250);
+  $$('#gbox .opt').forEach(b=>b.onclick=()=>{
+    if($('#gbox').dataset.lock==='1') return;$('#gbox').dataset.lock='1';
+    const right=q.opts[+b.dataset.k]===q.v;
+    if(right){b.classList.add('ok');G.score++}else{b.classList.add('bad');$$('#gbox .opt')[q.opts.indexOf(q.v)].classList.add('ok')}
+    $('#gfb').innerHTML=`${right?'✅ Correct!':'❌ The answer is'} <b>${esc(q.v.w)}</b> <span class="ipa">${esc(q.v.i)}</span>: ${esc(q.v.s[0][0])}`;
+    speak(sayWord(q.v.w));
+    setTimeout(()=>{$('#gbox').dataset.lock='0';G.i++;renderQ()},2200);
+  });
+}
+$('#gmodes').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b) return;$$('#gmodes .opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');G.mode=b.dataset.m;newGame()});
+
+/* ==================== INIT ==================== */
+buildSelects();buildSyllables();initExercises();drawCharts();renderSurvey();renderCats();renderVocab();fillIcons();
+go((location.hash||'#home').slice(1));
+</script>
+</body>
+</html>
